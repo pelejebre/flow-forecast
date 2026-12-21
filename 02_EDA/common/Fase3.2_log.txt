@@ -1,0 +1,23 @@
+=================================================================
+  CORRECCION DE VALORES NEGATIVOS EN CAUDALES (STACK COMPLETO)
+=================================================================
+Variable                                  Negativos  % del total
+-----------------------------------------------------------------
+CaudalPozoRey(m3s)                                0      0.0000%
+CaudalEntrante1H(m3s)                             2      0.0018%
+CaudalEntrante6H(m3s)                         3,360      2.9715%
+CaudalVertido(m3s)                                0      0.0000%
+AC16_Caudal_Canal(m3s)                            0      0.0000%
+AR28_Caudal_Rio(m3s)                              0      0.0000%
+AR30_Caudal_Rio(m3s)                            187      0.1654%
+AR31_Caudal_Rio(m3s)                              0      0.0000%
+AR32_Caudal_Rio(m3s)                              0      0.0000%
+AR33_Caudal_Rio(m3s)                              0      0.0000%
+AR34_Caudal_Rio(m3s)                              0      0.0000%
+E_33_Caudal_Salida(m3s)                          59      0.0522%
+-----------------------------------------------------------------
+Total valores negativos convertidos a NaN: 3,608
+=================================================================
+
+Nota: los valores negativos de Temperatura se CONSERVAN
+      (son fisicamente validos).

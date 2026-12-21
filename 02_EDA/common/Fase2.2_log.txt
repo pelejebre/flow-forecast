@@ -1,0 +1,98 @@
+═══════════════════════════════════════════════════════════════════════════
+  MANN-KENDALL  +  SEN'S SLOPE  (resolución diaria)
+═══════════════════════════════════════════════════════════════════════════
+Variable                                      Trend    p-value    Sen Slope  Signif.
+---------------------------------------------------------------------------
+CaudalPozoRey(m3s)                         decreasing    0.01958    -0.000102       Si
+CaudalEntrante1H(m3s)                      no trend     0.9524     0.000004        -
+CaudalEntrante6H(m3s)                      no trend      0.404     0.000069        -
+CaudalVertido(m3s)                         increasing          0     0.000000       Si
+CotaEmbalse(msnm)                          increasing   0.009766     0.000030       Si
+AC16_Caudal_Canal(m3s)                     no trend      0.522     0.000000        -
+AC16_Pluviometria(mm)                      no trend     0.4401     0.000000        -
+AR28_Caudal_Rio(m3s)                       increasing          0     0.000042       Si
+AR28_Pluviometria(mm)                      increasing    0.03783     0.000000       Si
+AR28_Temperatura_ambiente(degC)            increasing  7.045e-08     0.000444       Si
+AR30_Caudal_Rio(m3s)                       decreasing          0    -0.000587       Si
+AR30_Pluviometria(mm)                      no trend     0.3971     0.000000        -
+AR31_Caudal_Rio(m3s)                       increasing    0.01056     0.000027       Si
+AR31_Pluviometria_(mm)                     no trend     0.9069     0.000000        -
+AR32_Caudal_Rio(m3s)                       decreasing          0    -0.000161       Si
+AR32_Pluviometria(mm)                      no trend     0.2697     0.000000        -
+AR33_Caudal_Rio(m3s)                       decreasing          0    -0.000397       Si
+AR33_Pluviometria(mm)                      no trend     0.7977     0.000000        -
+AR34_Caudal_Rio(m3s)                       increasing          0     0.000061       Si
+AR34_Pluviometria(mm)                      no trend     0.2006     0.000000        -
+E_33_Caudal_Salida(m3s)                    increasing          0     0.000000       Si
+E_33_Cota_Embalse(m)                       no trend     0.5251     0.000008        -
+E_33_Pluviometria(mm)                      no trend     0.8516     0.000000        -
+E_33_Volumen_Embalse(Hm3)                  no trend     0.5583     0.000085        -
+E_50_Direccion_Viento(deg)                 no trend     0.6282     0.000269        -
+E_50_Humedad()                             decreasing          0    -0.020326       Si
+E_50_Pluviometria(mm)                      decreasing  1.998e-15     0.000000       Si
+E_50_Presion_Atmosferica(mbar)             no trend     0.4821    -0.000165        -
+E_50_Temperatura_ambiente(degC)            increasing      0.021     0.000445       Si
+E_50_Velocidad_Viento(kmh)                 decreasing          0    -0.000241       Si
+MC05_Cota_Rio(m)                           increasing          0     0.000040       Si
+MC05_Pluviometria(mm)                      no trend     0.6549     0.000000        -
+MC06_Cota_Rio(m)                           increasing          0     0.000109       Si
+MC06_Direccion_Viento(deg)                 decreasing  5.166e-07    -0.003250       Si
+MC06_Humedad()                             increasing   1.09e-06     0.001200       Si
+MC06_Pluviometria(mm)                      no trend     0.9744     0.000000        -
+MC06_Presion_Atmosferica(mbar)             increasing  5.526e-05     0.000255       Si
+MC06_Temperatura_ambiente(degC)            increasing          0     0.000822       Si
+MC06_Velocidad_Viento(kmh)                 decreasing  0.0001416    -0.000043       Si
+P_45_Pluviometria(mm)                      no trend     0.8526     0.000000        -
+P_46_Pluviometria(mm)                      no trend     0.5318     0.000000        -
+P_47_Pluviometria(mm)                      no trend     0.6979     0.000000        -
+P_48_Pluviometria(mm)                      no trend     0.8154     0.000000        -
+Total precipitation_Media(mm)              no trend     0.2318     0.000000        -
+Total precipitation_Maximo(mm)             no trend     0.1484     0.000000        -
+Surface pressure_Media(mbar)               no trend     0.9528    -0.000003        -
+Surface pressure_Maximo(mbar)              no trend     0.2709    -0.000064        -
+2 metre temperature_Media(C)               increasing  6.208e-11     0.000535       Si
+2 metre temperature_Maximo(C)              increasing  2.633e-11     0.000541       Si
+Instantaneous 10 metre wind gust_Media(km/h) no trend     0.5074     0.000044        -
+Instantaneous 10 metre wind gust_Maximo(km/h) no trend     0.9064     0.000010        -
+---------------------------------------------------------------------------
+  Variables con tendencia significativa (a=0.05): 25 / 51
+═══════════════════════════════════════════════════════════════════════════
+[IMG] Fase2.2_STL_CaudalPozoRey(m3s).png guardada.
+[IMG] Fase2.2_STL_AR28_Caudal_Rio(m3s).png guardada.
+[IMG] Fase2.2_STL_AR30_Caudal_Rio(m3s).png guardada.
+[IMG] Fase2.2_STL_CotaEmbalse(msnm).png guardada.
+[IMG] Fase2.2_STL_AR28_Temperatura_ambiente(degC).png guardada.
+[IMG] Fase2.2_STL_Total precipitation_Media(mm).png guardada.
+
+Variables con deriva significativa (candidatas a de-trending):
+   - CaudalPozoRey(m3s)  (Sen slope = -0.000102/dia)
+   - CaudalVertido(m3s)  (Sen slope = 0.000000/dia)
+   - CotaEmbalse(msnm)  (Sen slope = 0.000030/dia)
+   - AR28_Caudal_Rio(m3s)  (Sen slope = 0.000042/dia)
+   - AR28_Pluviometria(mm)  (Sen slope = 0.000000/dia)
+   - AR28_Temperatura_ambiente(degC)  (Sen slope = 0.000444/dia)
+   - AR30_Caudal_Rio(m3s)  (Sen slope = -0.000587/dia)
+   - AR31_Caudal_Rio(m3s)  (Sen slope = 0.000027/dia)
+   - AR32_Caudal_Rio(m3s)  (Sen slope = -0.000161/dia)
+   - AR33_Caudal_Rio(m3s)  (Sen slope = -0.000397/dia)
+   - AR34_Caudal_Rio(m3s)  (Sen slope = 0.000061/dia)
+   - E_33_Caudal_Salida(m3s)  (Sen slope = 0.000000/dia)
+   - E_50_Humedad()  (Sen slope = -0.020326/dia)
+   - E_50_Pluviometria(mm)  (Sen slope = 0.000000/dia)
+   - E_50_Temperatura_ambiente(degC)  (Sen slope = 0.000445/dia)
+   - E_50_Velocidad_Viento(kmh)  (Sen slope = -0.000241/dia)
+   - MC05_Cota_Rio(m)  (Sen slope = 0.000040/dia)
+   - MC06_Cota_Rio(m)  (Sen slope = 0.000109/dia)
+   - MC06_Direccion_Viento(deg)  (Sen slope = -0.003250/dia)
+   - MC06_Humedad()  (Sen slope = 0.001200/dia)
+   - MC06_Presion_Atmosferica(mbar)  (Sen slope = 0.000255/dia)
+   - MC06_Temperatura_ambiente(degC)  (Sen slope = 0.000822/dia)
+   - MC06_Velocidad_Viento(kmh)  (Sen slope = -0.000043/dia)
+   - 2 metre temperature_Media(C)  (Sen slope = 0.000535/dia)
+   - 2 metre temperature_Maximo(C)  (Sen slope = 0.000541/dia)
+
+Opciones:
+   a) Restar la tendencia lineal antes del entrenamiento (de-trending explicito)
+   b) Proveer descriptores climaticos de fondo al modelo
+   c) Aceptar y documentar: las redes neuronales pueden capturar derivas suaves si el
+      lookback es suficiente y los datos de train cubren la evolucion.

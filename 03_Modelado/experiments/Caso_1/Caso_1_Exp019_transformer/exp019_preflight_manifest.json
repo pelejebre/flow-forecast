@@ -1,0 +1,71 @@
+{
+  "experiment": "Exp019",
+  "architecture_name": "TemporalTransformerEncoder",
+  "family": "Transformer Encoder Temporal Directo",
+  "status": "PREFLIGHT_CERTIFIED_FROZEN",
+  "preflight_timestamp_utc": "2026-09-25T21:53:32.017485+00:00",
+  "EXECUTE_TRAINING_E19": false,
+  "input_lookback": 72,
+  "output_horizon": 24,
+  "features_count": 33,
+  "parameters_total": 70808,
+  "parameter_delta_vs_tcn_pct": -0.5617346365576902,
+  "hyperparameters": {
+    "d_model": 64,
+    "nhead": 4,
+    "num_layers": 2,
+    "dim_feedforward": 128,
+    "dropout": 0.2,
+    "activation": "GELU",
+    "norm_first": true,
+    "batch_first": true,
+    "positional_encoding": "Fixed Sinusoidal (Vaswani et al. 2017)",
+    "readout": "Last historical token z[:, -1, :] -> Linear(64, 24)",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 256,
+    "loss": "KGELoss(eps=1e-6)",
+    "gradient_clip": 1.0,
+    "reduce_lr_plateau": {
+      "factor": 0.5,
+      "patience": 5
+    },
+    "early_stopping": {
+      "patience": 20,
+      "monitor": "1 - val_kge_global_physical"
+    }
+  },
+  "seeds": [
+    7,
+    21,
+    42,
+    77,
+    123
+  ],
+  "frozen_reference_benchmark": {
+    "candidate": "TCN Exp017 Seed 007",
+    "multiseed_family": "TCN Exp017 (5 seeds: [7, 21, 42, 77, 123])",
+    "benchmark_file": "/home/pelejebre/laboratorio-ia/workspace/_PhD/04. Modelado/experiments/Caso_1_Exp017_tcn/metrics_per_seed_tcn.csv"
+  },
+  "decision_rules_frozen": {
+    "victoria_kge": "mean_delta_kge_global >= 0.020 and kge_wins_count >= 4 and safeguards_pass",
+    "victoria_rmse": "mean_rmse_reduction_pct >= 5.0 and rmse_wins_count >= 4 and safeguards_pass",
+    "safeguards": {
+      "scopes": [
+        "global",
+        "early_t1_t12",
+        "late_t13_t24",
+        "t1",
+        "t24"
+      ],
+      "kge_threshold": -0.01,
+      "rmse_increase_max_pct": 3.0
+    },
+    "scenarios": {
+      "A": "victoria_kge or victoria_rmse -> Transformer pasa a ser arquitectura candidata de referencia",
+      "B": "not A and safeguards_pass -> TCN Exp017 permanece como referencia por parsimonia",
+      "C": "not safeguards_pass -> Transformer Encoder descartado bajo este protocolo"
+    },
+    "checkpoint_selection_rule": "Si Escenario A: seed que maximice KGE f\u00edsico global en Validation entre [7, 21, 42, 77, 123]. Test NO interviene."
+  }
+}

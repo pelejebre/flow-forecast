@@ -1,0 +1,28 @@
+=================================================================
+  FASE 4.1 — REGLAS FISICAS (hard rules)
+=================================================================
+Variable                                   Corregidos Regla
+-----------------------------------------------------------------
+AR28_Temperatura_ambiente(degC)                     0   T<-20 o T>50
+MC06_Temperatura_ambiente(degC)                     0   T<-20 o T>50
+2 metre temperature_Media(C)                        0   T<-20 o T>50
+2 metre temperature_Maximo(C)                       0   T<-20 o T>50
+Surface pressure_Media(mbar)                        0   P<850 o P>1100
+Surface pressure_Maximo(mbar)                       0   P<850 o P>1100
+Instantaneous 10 metre wind gust_Media(km/h)          0   V>250
+Instantaneous 10 metre wind gust_Maximo(km/h)          0   V>250
+CaudalPozoRey(m3s)                                  0   Q<0 (residual)
+CaudalEntrante1H(m3s)                               0   Q<0 (residual)
+CaudalEntrante6H(m3s)                               0   Q<0 (residual)
+CaudalVertido(m3s)                                  0   Q<0 (residual)
+AC16_Caudal_Canal(m3s)                              0   Q<0 (residual)
+AR28_Caudal_Rio(m3s)                                0   Q<0 (residual)
+AR30_Caudal_Rio(m3s)                                0   Q<0 (residual)
+AR31_Caudal_Rio(m3s)                                0   Q<0 (residual)
+AR32_Caudal_Rio(m3s)                                0   Q<0 (residual)
+AR33_Caudal_Rio(m3s)                                0   Q<0 (residual)
+AR34_Caudal_Rio(m3s)                                0   Q<0 (residual)
+E_33_Caudal_Salida(m3s)                             0   Q<0 (residual)
+-----------------------------------------------------------------
+Total valores corregidos por hard rules: 0
+=================================================================

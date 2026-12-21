@@ -1,0 +1,26 @@
+======================================================================
+  IMPUTACION DE BRECHAS CORTAS (≤ 6h)
+======================================================================
+Variable                                   Metodo              Imputados
+---------------------------------------------------------------------------
+CaudalPozoRey(m3s)                         time+edge-fill            871
+CaudalEntrante1H(m3s)                      time+edge-fill          4,507
+CaudalEntrante6H(m3s)                      time+edge-fill          4,112
+CaudalVertido(m3s)                         time+edge-fill            930
+CotaEmbalse(msnm)                          time+edge-fill             13
+AC16_Caudal_Canal(m3s)                     time+edge-fill          1,107
+AR28_Caudal_Rio(m3s)                       time+edge-fill          1,119
+AR28_Temperatura_ambiente(degC)            pchip+edge-fill            13
+AR30_Caudal_Rio(m3s)                       time+edge-fill            631
+AR31_Caudal_Rio(m3s)                       time+edge-fill            698
+AR32_Caudal_Rio(m3s)                       time+edge-fill            707
+AR33_Caudal_Rio(m3s)                       time+edge-fill            665
+AR34_Caudal_Rio(m3s)                       time+edge-fill          1,043
+E_33_Caudal_Salida(m3s)                    time+edge-fill            922
+E_33_Cota_Embalse(m)                       time+edge-fill              3
+MC05_Cota_Rio(m)                           time+edge-fill             13
+MC06_Cota_Rio(m)                           time+edge-fill             13
+MC06_Temperatura_ambiente(degC)            pchip+edge-fill            26
+---------------------------------------------------------------------------
+Total valores imputados (brechas cortas): 17,393
+===========================================================================

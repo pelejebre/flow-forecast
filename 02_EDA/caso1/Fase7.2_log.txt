@@ -1,0 +1,28 @@
+======================================================================
+  CORRELACION CRUZADA (CCF) Y TIEMPO DE CONCENTRACION
+======================================================================
+AC16_Pluviometria(mm): Lag optimo = 13h | CCF max = 0.3248
+AR28_Pluviometria(mm): Lag optimo = 11h | CCF max = 0.3132
+AR30_Pluviometria(mm): Lag optimo = 13h | CCF max = 0.3607
+AR31_Pluviometria_(mm): Lag optimo = 13h | CCF max = 0.3540
+AR32_Pluviometria(mm): Lag optimo = 11h | CCF max = 0.3266
+AR34_Pluviometria(mm): Lag optimo = 15h | CCF max = 0.3324
+E_33_Pluviometria(mm): Lag optimo = 12h | CCF max = 0.3309
+P_45_Pluviometria(mm): Lag optimo = 13h | CCF max = 0.3633
+P_46_Pluviometria(mm): Lag optimo = 13h | CCF max = 0.3806
+P_47_Pluviometria(mm): Lag optimo = 13h | CCF max = 0.3561
+MC05_Pluviometria(mm): Lag optimo = 11h | CCF max = 0.3188
+Total precipitation_Media(mm): Lag optimo = 20h | CCF max = 0.4077
+Total precipitation_Maximo(mm): Lag optimo = 24h | CCF max = 0.3814
+
+--- ANALISIS DE TRANSITO HIDRAULICO (CAUDALES AGUAS ARRIBA) ---
+AC16_Caudal_Canal(m3s) (Aforo): Lag optimo = 72h | CCF max = -0.2616
+AR28_Caudal_Rio(m3s) (Aforo): Lag optimo = 0h | CCF max = 0.8681
+AR30_Caudal_Rio(m3s) (Aforo): Lag optimo = 4h | CCF max = 0.7364
+AR31_Caudal_Rio(m3s) (Aforo): Lag optimo = 4h | CCF max = 0.7975
+AR34_Caudal_Rio(m3s) (Aforo): Lag optimo = 3h | CCF max = 0.8023
+E_33_Caudal_Salida(m3s) (Aforo): Lag optimo = 0h | CCF max = 0.9134
+
+Tiempo de concentración estimado (Tc): Mediana = 13h, Máximo = 24h
+Lookback mínimo LSTM recomendado: >= 24h
+Figura guardada: E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase7.2_ccf.png

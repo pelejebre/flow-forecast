@@ -1,0 +1,485 @@
+EDA-MI-01 | Metadatos MI compartidos: {'scope': 'EDA-MI-08/train_by_date', 'train_fraction': 0.6782682512733447, 'n_total': 113088, 'n_train': 76704, 'train_start_inclusive': '2012-01-01 00:00:00', 'train_end_inclusive': '2020-09-30 23:00:00', 'cutoff_exclusive': '2020-10-01 00:00:00', 'n_complete': 76704, 'n_sample': 10000, 'sample_start': '2012-01-02 11:00:00', 'sample_end': '2020-09-30 04:00:00', 'seed': 42, 'n_neighbors': 3, 'units': 'nats', 'features': ['CaudalPozoRey(m3s)', 'AC16_Caudal_Canal(m3s)', 'AC16_Pluviometria(mm)', 'AR28_Caudal_Rio(m3s)', 'AR28_Pluviometria(mm)', 'AR28_Temperatura_ambiente(degC)', 'AR30_Caudal_Rio(m3s)', 'AR30_Pluviometria(mm)', 'AR31_Caudal_Rio(m3s)', 'AR31_Pluviometria_(mm)', 'AR32_Caudal_Rio(m3s)', 'AR32_Pluviometria(mm)', 'AR33_Caudal_Rio(m3s)', 'AR33_Pluviometria(mm)', 'AR34_Caudal_Rio(m3s)', 'AR34_Pluviometria(mm)', 'E_33_Pluviometria(mm)', 'MC05_Cota_Rio(m)', 'MC05_Pluviometria(mm)', 'MC06_Cota_Rio(m)', 'MC06_Pluviometria(mm)', 'MC06_Temperatura_ambiente(degC)', 'P_45_Pluviometria(mm)', 'P_46_Pluviometria(mm)', 'P_47_Pluviometria(mm)', 'P_48_Pluviometria(mm)', 'Total precipitation_Media(mm)', 'Total precipitation_Maximo(mm)', 'Surface pressure_Media(mbar)', 'Surface pressure_Maximo(mbar)', '2 metre temperature_Media(C)', '2 metre temperature_Maximo(C)', 'Instantaneous 10 metre wind gust_Media(km/h)', 'Instantaneous 10 metre wind gust_Maximo(km/h)', 'AC16_Pluviometria(mm)_cbrt', 'AR28_Pluviometria(mm)_cbrt', 'AR30_Pluviometria(mm)_cbrt', 'AR31_Pluviometria_(mm)_cbrt', 'AR32_Pluviometria(mm)_cbrt', 'AR33_Pluviometria(mm)_cbrt', 'AR34_Pluviometria(mm)_cbrt', 'E_33_Pluviometria(mm)_cbrt', 'MC05_Pluviometria(mm)_cbrt', 'MC06_Pluviometria(mm)_cbrt', 'P_45_Pluviometria(mm)_cbrt', 'P_46_Pluviometria(mm)_cbrt', 'P_47_Pluviometria(mm)_cbrt', 'P_48_Pluviometria(mm)_cbrt', 'Total precipitation_Media(mm)_cbrt', 'Total precipitation_Maximo(mm)_cbrt', 'CaudalPozoRey(m3s)_cbrt', 'AC16_Caudal_Canal(m3s)_cbrt', 'AR28_Caudal_Rio(m3s)_cbrt', 'AR30_Caudal_Rio(m3s)_cbrt', 'AR31_Caudal_Rio(m3s)_cbrt', 'AR32_Caudal_Rio(m3s)_cbrt', 'AR33_Caudal_Rio(m3s)_cbrt', 'AR34_Caudal_Rio(m3s)_cbrt', 'flag_rain_AC16_Pluviometria(mm)', 'flag_rain_AR28_Pluviometria(mm)', 'flag_rain_AR30_Pluviometria(mm)', 'flag_rain_AR31_Pluviometria_(mm)', 'flag_rain_AR32_Pluviometria(mm)', 'flag_rain_AR33_Pluviometria(mm)', 'flag_rain_AR34_Pluviometria(mm)', 'flag_rain_E_33_Pluviometria(mm)', 'flag_rain_MC05_Pluviometria(mm)', 'flag_rain_MC06_Pluviometria(mm)', 'flag_rain_P_45_Pluviometria(mm)', 'flag_rain_P_46_Pluviometria(mm)', 'flag_rain_P_47_Pluviometria(mm)', 'flag_rain_P_48_Pluviometria(mm)', 'flag_rain_Total precipitation_Media(mm)', 'flag_rain_Total precipitation_Maximo(mm)', 'AC16_Pluviometria(mm)_roll_sum_6h', 'AC16_Pluviometria(mm)_roll_sum_6h_cbrt', 'AC16_Pluviometria(mm)_roll_sum_24h', 'AC16_Pluviometria(mm)_roll_sum_24h_cbrt', 'AC16_Pluviometria(mm)_roll_sum_72h', 'AC16_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR28_Pluviometria(mm)_roll_sum_6h', 'AR28_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR28_Pluviometria(mm)_roll_sum_24h', 'AR28_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR28_Pluviometria(mm)_roll_sum_72h', 'AR28_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR30_Pluviometria(mm)_roll_sum_6h', 'AR30_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR30_Pluviometria(mm)_roll_sum_24h', 'AR30_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR30_Pluviometria(mm)_roll_sum_72h', 'AR30_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR31_Pluviometria_(mm)_roll_sum_6h', 'AR31_Pluviometria_(mm)_roll_sum_6h_cbrt', 'AR31_Pluviometria_(mm)_roll_sum_24h', 'AR31_Pluviometria_(mm)_roll_sum_24h_cbrt', 'AR31_Pluviometria_(mm)_roll_sum_72h', 'AR31_Pluviometria_(mm)_roll_sum_72h_cbrt', 'AR32_Pluviometria(mm)_roll_sum_6h', 'AR32_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR32_Pluviometria(mm)_roll_sum_24h', 'AR32_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR32_Pluviometria(mm)_roll_sum_72h', 'AR32_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR33_Pluviometria(mm)_roll_sum_6h', 'AR33_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR33_Pluviometria(mm)_roll_sum_24h', 'AR33_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR33_Pluviometria(mm)_roll_sum_72h', 'AR33_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR34_Pluviometria(mm)_roll_sum_6h', 'AR34_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR34_Pluviometria(mm)_roll_sum_24h', 'AR34_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR34_Pluviometria(mm)_roll_sum_72h', 'AR34_Pluviometria(mm)_roll_sum_72h_cbrt', 'E_33_Pluviometria(mm)_roll_sum_6h', 'E_33_Pluviometria(mm)_roll_sum_6h_cbrt', 'E_33_Pluviometria(mm)_roll_sum_24h', 'E_33_Pluviometria(mm)_roll_sum_24h_cbrt', 'E_33_Pluviometria(mm)_roll_sum_72h', 'E_33_Pluviometria(mm)_roll_sum_72h_cbrt', 'MC05_Pluviometria(mm)_roll_sum_6h', 'MC05_Pluviometria(mm)_roll_sum_6h_cbrt', 'MC05_Pluviometria(mm)_roll_sum_24h', 'MC05_Pluviometria(mm)_roll_sum_24h_cbrt', 'MC05_Pluviometria(mm)_roll_sum_72h', 'MC05_Pluviometria(mm)_roll_sum_72h_cbrt', 'MC06_Pluviometria(mm)_roll_sum_6h', 'MC06_Pluviometria(mm)_roll_sum_6h_cbrt', 'MC06_Pluviometria(mm)_roll_sum_24h', 'MC06_Pluviometria(mm)_roll_sum_24h_cbrt', 'MC06_Pluviometria(mm)_roll_sum_72h', 'MC06_Pluviometria(mm)_roll_sum_72h_cbrt', 'P_45_Pluviometria(mm)_roll_sum_6h', 'P_45_Pluviometria(mm)_roll_sum_6h_cbrt', 'P_45_Pluviometria(mm)_roll_sum_24h', 'P_45_Pluviometria(mm)_roll_sum_24h_cbrt', 'P_45_Pluviometria(mm)_roll_sum_72h', 'P_45_Pluviometria(mm)_roll_sum_72h_cbrt', 'P_46_Pluviometria(mm)_roll_sum_6h', 'P_46_Pluviometria(mm)_roll_sum_6h_cbrt', 'P_46_Pluviometria(mm)_roll_sum_24h', 'P_46_Pluviometria(mm)_roll_sum_24h_cbrt', 'P_46_Pluviometria(mm)_roll_sum_72h', 'P_46_Pluviometria(mm)_roll_sum_72h_cbrt', 'P_47_Pluviometria(mm)_roll_sum_6h', 'P_47_Pluviometria(mm)_roll_sum_6h_cbrt', 'P_47_Pluviometria(mm)_roll_sum_24h', 'P_47_Pluviometria(mm)_roll_sum_24h_cbrt', 'P_47_Pluviometria(mm)_roll_sum_72h', 'P_47_Pluviometria(mm)_roll_sum_72h_cbrt', 'P_48_Pluviometria(mm)_roll_sum_6h', 'P_48_Pluviometria(mm)_roll_sum_6h_cbrt', 'P_48_Pluviometria(mm)_roll_sum_24h', 'P_48_Pluviometria(mm)_roll_sum_24h_cbrt', 'P_48_Pluviometria(mm)_roll_sum_72h', 'P_48_Pluviometria(mm)_roll_sum_72h_cbrt', 'Total precipitation_Media(mm)_roll_sum_6h', 'Total precipitation_Media(mm)_roll_sum_6h_cbrt', 'Total precipitation_Media(mm)_roll_sum_24h', 'Total precipitation_Media(mm)_roll_sum_24h_cbrt', 'Total precipitation_Media(mm)_roll_sum_72h', 'Total precipitation_Media(mm)_roll_sum_72h_cbrt', 'Total precipitation_Maximo(mm)_roll_sum_6h', 'Total precipitation_Maximo(mm)_roll_sum_6h_cbrt', 'Total precipitation_Maximo(mm)_roll_sum_24h', 'Total precipitation_Maximo(mm)_roll_sum_24h_cbrt', 'Total precipitation_Maximo(mm)_roll_sum_72h', 'Total precipitation_Maximo(mm)_roll_sum_72h_cbrt'], 'candidate_features': ['CaudalPozoRey(m3s)', 'AC16_Caudal_Canal(m3s)', 'AC16_Pluviometria(mm)', 'AR28_Caudal_Rio(m3s)', 'AR28_Pluviometria(mm)', 'AR28_Temperatura_ambiente(degC)', 'AR30_Caudal_Rio(m3s)', 'AR30_Pluviometria(mm)', 'AR31_Caudal_Rio(m3s)', 'AR31_Pluviometria_(mm)', 'AR32_Caudal_Rio(m3s)', 'AR32_Pluviometria(mm)', 'AR33_Caudal_Rio(m3s)', 'AR33_Pluviometria(mm)', 'AR34_Caudal_Rio(m3s)', 'AR34_Pluviometria(mm)', 'E_33_Pluviometria(mm)', 'MC05_Cota_Rio(m)', 'MC05_Pluviometria(mm)', 'MC06_Cota_Rio(m)', 'MC06_Pluviometria(mm)', 'MC06_Temperatura_ambiente(degC)', 'P_45_Pluviometria(mm)', 'P_46_Pluviometria(mm)', 'P_47_Pluviometria(mm)', 'P_48_Pluviometria(mm)', 'Total precipitation_Media(mm)', 'Total precipitation_Maximo(mm)', 'Surface pressure_Media(mbar)', 'Surface pressure_Maximo(mbar)', '2 metre temperature_Media(C)', '2 metre temperature_Maximo(C)', 'Instantaneous 10 metre wind gust_Media(km/h)', 'Instantaneous 10 metre wind gust_Maximo(km/h)', 'AC16_Pluviometria(mm)_cbrt', 'AR28_Pluviometria(mm)_cbrt', 'AR30_Pluviometria(mm)_cbrt', 'AR31_Pluviometria_(mm)_cbrt', 'AR32_Pluviometria(mm)_cbrt', 'AR33_Pluviometria(mm)_cbrt', 'AR34_Pluviometria(mm)_cbrt', 'E_33_Pluviometria(mm)_cbrt', 'MC05_Pluviometria(mm)_cbrt', 'MC06_Pluviometria(mm)_cbrt', 'P_45_Pluviometria(mm)_cbrt', 'P_46_Pluviometria(mm)_cbrt', 'P_47_Pluviometria(mm)_cbrt', 'P_48_Pluviometria(mm)_cbrt', 'Total precipitation_Media(mm)_cbrt', 'Total precipitation_Maximo(mm)_cbrt', 'CaudalPozoRey(m3s)_cbrt', 'AC16_Caudal_Canal(m3s)_cbrt', 'AR28_Caudal_Rio(m3s)_cbrt', 'AR30_Caudal_Rio(m3s)_cbrt', 'AR31_Caudal_Rio(m3s)_cbrt', 'AR32_Caudal_Rio(m3s)_cbrt', 'AR33_Caudal_Rio(m3s)_cbrt', 'AR34_Caudal_Rio(m3s)_cbrt', 'flag_rain_AC16_Pluviometria(mm)', 'flag_rain_AR28_Pluviometria(mm)', 'flag_rain_AR30_Pluviometria(mm)', 'flag_rain_AR31_Pluviometria_(mm)', 'flag_rain_AR32_Pluviometria(mm)', 'flag_rain_AR33_Pluviometria(mm)', 'flag_rain_AR34_Pluviometria(mm)', 'flag_rain_E_33_Pluviometria(mm)', 'flag_rain_MC05_Pluviometria(mm)', 'flag_rain_MC06_Pluviometria(mm)', 'flag_rain_P_45_Pluviometria(mm)', 'flag_rain_P_46_Pluviometria(mm)', 'flag_rain_P_47_Pluviometria(mm)', 'flag_rain_P_48_Pluviometria(mm)', 'flag_rain_Total precipitation_Media(mm)', 'flag_rain_Total precipitation_Maximo(mm)', 'AC16_Pluviometria(mm)_roll_sum_6h', 'AC16_Pluviometria(mm)_roll_sum_6h_cbrt', 'AC16_Pluviometria(mm)_roll_sum_24h', 'AC16_Pluviometria(mm)_roll_sum_24h_cbrt', 'AC16_Pluviometria(mm)_roll_sum_72h', 'AC16_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR28_Pluviometria(mm)_roll_sum_6h', 'AR28_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR28_Pluviometria(mm)_roll_sum_24h', 'AR28_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR28_Pluviometria(mm)_roll_sum_72h', 'AR28_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR30_Pluviometria(mm)_roll_sum_6h', 'AR30_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR30_Pluviometria(mm)_roll_sum_24h', 'AR30_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR30_Pluviometria(mm)_roll_sum_72h', 'AR30_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR31_Pluviometria_(mm)_roll_sum_6h', 'AR31_Pluviometria_(mm)_roll_sum_6h_cbrt', 'AR31_Pluviometria_(mm)_roll_sum_24h', 'AR31_Pluviometria_(mm)_roll_sum_24h_cbrt', 'AR31_Pluviometria_(mm)_roll_sum_72h', 'AR31_Pluviometria_(mm)_roll_sum_72h_cbrt', 'AR32_Pluviometria(mm)_roll_sum_6h', 'AR32_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR32_Pluviometria(mm)_roll_sum_24h', 'AR32_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR32_Pluviometria(mm)_roll_sum_72h', 'AR32_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR33_Pluviometria(mm)_roll_sum_6h', 'AR33_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR33_Pluviometria(mm)_roll_sum_24h', 'AR33_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR33_Pluviometria(mm)_roll_sum_72h', 'AR33_Pluviometria(mm)_roll_sum_72h_cbrt', 'AR34_Pluviometria(mm)_roll_sum_6h', 'AR34_Pluviometria(mm)_roll_sum_6h_cbrt', 'AR34_Pluviometria(mm)_roll_sum_24h', 'AR34_Pluviometria(mm)_roll_sum_24h_cbrt', 'AR34_Pluviometria(mm)_roll_sum_72h', 'AR34_Pluviometria(mm)_roll_sum_72h_cbrt', 'E_33_Pluviometria(mm)_roll_sum_6h', 'E_33_Pluviometria(mm)_roll_sum_6h_cbrt', 'E_33_Pluviometria(mm)_roll_sum_24h', 'E_33_Pluviometria(mm)_roll_sum_24h_cbrt', 'E_33_Pluviometria(mm)_roll_sum_72h', 'E_33_Pluviometria(mm)_roll_sum_72h_cbrt', 'MC05_Pluviometria(mm)_roll_sum_6h', 'MC05_Pluviometria(mm)_roll_sum_6h_cbrt', 'MC05_Pluviometria(mm)_roll_sum_24h', 'MC05_Pluviometria(mm)_roll_sum_24h_cbrt', 'MC05_Pluviometria(mm)_roll_sum_72h', 'MC05_Pluviometria(mm)_roll_sum_72h_cbrt', 'MC06_Pluviometria(mm)_roll_sum_6h', 'MC06_Pluviometria(mm)_roll_sum_6h_cbrt', 'MC06_Pluviometria(mm)_roll_sum_24h', 'MC06_Pluviometria(mm)_roll_sum_24h_cbrt', 'MC06_Pluviometria(mm)_roll_sum_72h', 'MC06_Pluviometria(mm)_roll_sum_72h_cbrt', 'P_45_Pluviometria(mm)_roll_sum_6h', 'P_45_Pluviometria(mm)_roll_sum_6h_cbrt', 'P_45_Pluviometria(mm)_roll_sum_24h', 'P_45_Pluviometria(mm)_roll_sum_24h_cbrt', 'P_45_Pluviometria(mm)_roll_sum_72h', 'P_45_Pluviometria(mm)_roll_sum_72h_cbrt', 'P_46_Pluviometria(mm)_roll_sum_6h', 'P_46_Pluviometria(mm)_roll_sum_6h_cbrt', 'P_46_Pluviometria(mm)_roll_sum_24h', 'P_46_Pluviometria(mm)_roll_sum_24h_cbrt', 'P_46_Pluviometria(mm)_roll_sum_72h', 'P_46_Pluviometria(mm)_roll_sum_72h_cbrt', 'P_47_Pluviometria(mm)_roll_sum_6h', 'P_47_Pluviometria(mm)_roll_sum_6h_cbrt', 'P_47_Pluviometria(mm)_roll_sum_24h', 'P_47_Pluviometria(mm)_roll_sum_24h_cbrt', 'P_47_Pluviometria(mm)_roll_sum_72h', 'P_47_Pluviometria(mm)_roll_sum_72h_cbrt', 'P_48_Pluviometria(mm)_roll_sum_6h', 'P_48_Pluviometria(mm)_roll_sum_6h_cbrt', 'P_48_Pluviometria(mm)_roll_sum_24h', 'P_48_Pluviometria(mm)_roll_sum_24h_cbrt', 'P_48_Pluviometria(mm)_roll_sum_72h', 'P_48_Pluviometria(mm)_roll_sum_72h_cbrt', 'Total precipitation_Media(mm)_roll_sum_6h', 'Total precipitation_Media(mm)_roll_sum_6h_cbrt', 'Total precipitation_Media(mm)_roll_sum_24h', 'Total precipitation_Media(mm)_roll_sum_24h_cbrt', 'Total precipitation_Media(mm)_roll_sum_72h', 'Total precipitation_Media(mm)_roll_sum_72h_cbrt', 'Total precipitation_Maximo(mm)_roll_sum_6h', 'Total precipitation_Maximo(mm)_roll_sum_6h_cbrt', 'Total precipitation_Maximo(mm)_roll_sum_24h', 'Total precipitation_Maximo(mm)_roll_sum_24h_cbrt', 'Total precipitation_Maximo(mm)_roll_sum_72h', 'Total precipitation_Maximo(mm)_roll_sum_72h_cbrt'], 'effective_discrete_mask': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'excluded_quality': ['flag_isolation_forest', 'flag_lof', 'is_outlier_iqr_any', 'is_spike', 'is_anomaly_multivar'], 'policy': 'EDA-MI-02: semantic discrete mask; sample constants=0; singleton classes=not estimated'}
+EDA-MI-01 | Pearson: 76704 filas, índice train idéntico a 7.1 antes de dropna.
+EDA-MI-03 | Familia objetivo fuera de Pearson, conservada como historia: ['CaudalEntrante1H(m3s)', 'CaudalEntrante1H(m3s)_cbrt']
+EDA-MI-03 | Cobertura MI válida para 154 candidatas; cero es válido.
+EDA-MI-03 | Historia: X hasta t, Y de t+1 a t+H. Calidad retrospectiva: solo diagnóstico sin reconstrucción causal.
+Redundancia: AR28_Caudal_Rio(m3s) ↔ CaudalPozoRey(m3s) | corr = 0.906 | Eliminando: AR28_Caudal_Rio(m3s)
+Redundancia: AR31_Pluviometria_(mm) ↔ AR30_Pluviometria(mm) | corr = 0.941 | Eliminando: AR31_Pluviometria_(mm)
+Redundancia: AR32_Caudal_Rio(m3s) ↔ AR31_Caudal_Rio(m3s) | corr = 0.947 | Eliminando: AR32_Caudal_Rio(m3s)
+Redundancia: E_33_Pluviometria(mm) ↔ AC16_Pluviometria(mm) | corr = 0.944 | Eliminando: E_33_Pluviometria(mm)
+Redundancia: MC06_Temperatura_ambiente(degC) ↔ AR28_Temperatura_ambiente(degC) | corr = 0.927 | Eliminando: AR28_Temperatura_ambiente(degC)
+Redundancia: P_47_Pluviometria(mm) ↔ AR32_Pluviometria(mm) | corr = 0.920 | Eliminando: P_47_Pluviometria(mm)
+Redundancia: Total precipitation_Maximo(mm) ↔ Total precipitation_Media(mm) | corr = 0.945 | Eliminando: Total precipitation_Media(mm)
+Redundancia: Surface pressure_Maximo(mbar) ↔ Surface pressure_Media(mbar) | corr = 0.986 | Eliminando: Surface pressure_Media(mbar)
+Redundancia: 2 metre temperature_Media(C) ↔ AR28_Temperatura_ambiente(degC) | corr = 0.950 | Eliminando: AR28_Temperatura_ambiente(degC)
+Redundancia: 2 metre temperature_Media(C) ↔ MC06_Temperatura_ambiente(degC) | corr = 0.915 | Eliminando: MC06_Temperatura_ambiente(degC)
+Redundancia: 2 metre temperature_Maximo(C) ↔ AR28_Temperatura_ambiente(degC) | corr = 0.951 | Eliminando: AR28_Temperatura_ambiente(degC)
+Redundancia: 2 metre temperature_Maximo(C) ↔ MC06_Temperatura_ambiente(degC) | corr = 0.920 | Eliminando: MC06_Temperatura_ambiente(degC)
+Redundancia: 2 metre temperature_Maximo(C) ↔ 2 metre temperature_Media(C) | corr = 0.997 | Eliminando: 2 metre temperature_Media(C)
+Redundancia: Instantaneous 10 metre wind gust_Maximo(km/h) ↔ Instantaneous 10 metre wind gust_Media(km/h) | corr = 0.954 | Eliminando: Instantaneous 10 metre wind gust_Media(km/h)
+Redundancia: AR31_Pluviometria_(mm)_cbrt ↔ AR30_Pluviometria(mm)_cbrt | corr = 0.934 | Eliminando: AR30_Pluviometria(mm)_cbrt
+Redundancia: E_33_Pluviometria(mm)_cbrt ↔ AC16_Pluviometria(mm)_cbrt | corr = 0.927 | Eliminando: E_33_Pluviometria(mm)_cbrt
+Redundancia: P_46_Pluviometria(mm)_cbrt ↔ AR30_Pluviometria(mm)_cbrt | corr = 0.902 | Eliminando: P_46_Pluviometria(mm)_cbrt
+Redundancia: P_46_Pluviometria(mm)_cbrt ↔ AR31_Pluviometria_(mm)_cbrt | corr = 0.911 | Eliminando: P_46_Pluviometria(mm)_cbrt
+Redundancia: P_47_Pluviometria(mm)_cbrt ↔ AR32_Pluviometria(mm)_cbrt | corr = 0.920 | Eliminando: AR32_Pluviometria(mm)_cbrt
+Redundancia: Total precipitation_Maximo(mm)_cbrt ↔ Total precipitation_Media(mm)_cbrt | corr = 0.986 | Eliminando: Total precipitation_Media(mm)_cbrt
+Redundancia: CaudalPozoRey(m3s)_cbrt ↔ MC05_Cota_Rio(m) | corr = 0.945 | Eliminando: MC05_Cota_Rio(m)
+Redundancia: AC16_Caudal_Canal(m3s)_cbrt ↔ AC16_Caudal_Canal(m3s) | corr = 0.973 | Eliminando: AC16_Caudal_Canal(m3s)
+Redundancia: AR30_Caudal_Rio(m3s)_cbrt ↔ AR30_Caudal_Rio(m3s) | corr = 0.914 | Eliminando: AR30_Caudal_Rio(m3s)_cbrt
+Redundancia: AR32_Caudal_Rio(m3s)_cbrt ↔ AR31_Caudal_Rio(m3s)_cbrt | corr = 0.916 | Eliminando: AR32_Caudal_Rio(m3s)_cbrt
+Redundancia: AR28_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.925 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR28_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.927 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR30_Pluviometria(mm)_roll_sum_6h ↔ AC16_Pluviometria(mm)_roll_sum_6h | corr = 0.949 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h
+Redundancia: AR30_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.941 | Eliminando: AC16_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: AR30_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.966 | Eliminando: AR30_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR30_Pluviometria(mm)_roll_sum_24h ↔ AR28_Pluviometria(mm)_roll_sum_24h | corr = 0.912 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR30_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.962 | Eliminando: AR30_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR30_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.909 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR30_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.974 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR30_Pluviometria(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.944 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR30_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.975 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR30_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.934 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_6h ↔ AC16_Pluviometria(mm)_roll_sum_6h | corr = 0.950 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_6h
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_6h ↔ AR30_Pluviometria(mm)_roll_sum_6h | corr = 0.978 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_6h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.942 | Eliminando: AC16_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_6h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.967 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.969 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_24h
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_24h ↔ AR28_Pluviometria(mm)_roll_sum_24h | corr = 0.904 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_24h ↔ AR30_Pluviometria(mm)_roll_sum_24h | corr = 0.988 | Eliminando: AR30_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.962 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_24h_cbrt
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_24h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.904 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.979 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_24h_cbrt
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.977 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.937 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.991 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.973 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.929 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.984 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_6h ↔ AC16_Pluviometria(mm)_roll_sum_6h | corr = 0.907 | Eliminando: AR32_Pluviometria(mm)_roll_sum_6h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_6h ↔ AR30_Pluviometria(mm)_roll_sum_6h | corr = 0.918 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_6h ↔ AR31_Pluviometria_(mm)_roll_sum_6h | corr = 0.931 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_6h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.903 | Eliminando: AC16_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.921 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_6h_cbrt | corr = 0.933 | Eliminando: AR32_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.947 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_24h ↔ AR30_Pluviometria(mm)_roll_sum_24h | corr = 0.952 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_24h ↔ AR31_Pluviometria_(mm)_roll_sum_24h | corr = 0.960 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.939 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.953 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.959 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.960 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.928 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.964 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.971 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR32_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.955 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.918 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.966 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR32_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.971 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.906 | Eliminando: AR33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.907 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR33_Pluviometria(mm)_roll_sum_24h ↔ AR32_Pluviometria(mm)_roll_sum_24h | corr = 0.919 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.925 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.926 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.932 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.943 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.931 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR33_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.919 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR33_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.919 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: AR33_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.938 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.944 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.946 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.950 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: AR33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.960 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.926 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h ↔ AR30_Pluviometria(mm)_roll_sum_24h | corr = 0.925 | Eliminando: AR30_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h ↔ AR31_Pluviometria_(mm)_roll_sum_24h | corr = 0.925 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h ↔ AR32_Pluviometria(mm)_roll_sum_24h | corr = 0.902 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.926 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.909 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.930 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.930 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.908 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.947 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.921 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.947 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.947 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.932 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.946 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.931 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.949 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.951 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.934 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: AR34_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.927 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_6h ↔ AC16_Pluviometria(mm)_roll_sum_6h | corr = 0.973 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_6h ↔ AR30_Pluviometria(mm)_roll_sum_6h | corr = 0.948 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_6h ↔ AR31_Pluviometria_(mm)_roll_sum_6h | corr = 0.943 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.961 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.945 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_6h_cbrt | corr = 0.943 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.906 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.978 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h ↔ AR30_Pluviometria(mm)_roll_sum_24h | corr = 0.970 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h ↔ AR31_Pluviometria_(mm)_roll_sum_24h | corr = 0.967 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h ↔ AR32_Pluviometria(mm)_roll_sum_24h | corr = 0.938 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h ↔ AR33_Pluviometria(mm)_roll_sum_24h | corr = 0.901 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h ↔ AR34_Pluviometria(mm)_roll_sum_24h | corr = 0.930 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.974 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.901 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.968 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.966 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.944 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.930 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.931 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.981 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.931 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.981 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.978 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.953 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h ↔ AR33_Pluviometria(mm)_roll_sum_72h | corr = 0.930 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h ↔ AR34_Pluviometria(mm)_roll_sum_72h | corr = 0.949 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.982 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.928 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.980 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.978 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.960 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.950 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: E_33_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.950 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h ↔ AC16_Pluviometria(mm)_roll_sum_6h | corr = 0.913 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h ↔ AR32_Pluviometria(mm)_roll_sum_6h | corr = 0.921 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h ↔ AR33_Pluviometria(mm)_roll_sum_6h | corr = 0.919 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h ↔ E_33_Pluviometria(mm)_roll_sum_6h | corr = 0.908 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.916 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.910 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_6h_cbrt | corr = 0.920 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.929 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.920 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_6h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.916 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.948 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h ↔ AR30_Pluviometria(mm)_roll_sum_24h | corr = 0.937 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h ↔ AR31_Pluviometria_(mm)_roll_sum_24h | corr = 0.937 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h ↔ AR32_Pluviometria(mm)_roll_sum_24h | corr = 0.950 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h ↔ AR33_Pluviometria(mm)_roll_sum_24h | corr = 0.949 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h ↔ E_33_Pluviometria(mm)_roll_sum_24h | corr = 0.945 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.949 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.947 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.952 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.957 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.954 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.915 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_24h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.951 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.962 | Eliminando: MC05_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.921 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.959 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.957 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.963 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h ↔ AR33_Pluviometria(mm)_roll_sum_72h | corr = 0.964 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h ↔ AR34_Pluviometria(mm)_roll_sum_72h | corr = 0.928 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h ↔ E_33_Pluviometria(mm)_roll_sum_72h | corr = 0.963 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.963 | Eliminando: MC05_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.918 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.962 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.965 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.969 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.967 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.939 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC05_Pluviometria(mm)_roll_sum_72h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.966 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_24h ↔ AR33_Pluviometria(mm)_roll_sum_24h | corr = 0.922 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h
+Redundancia: MC06_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.900 | Eliminando: MC06_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.929 | Eliminando: MC06_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_24h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.915 | Eliminando: MC06_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.902 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h ↔ AR33_Pluviometria(mm)_roll_sum_72h | corr = 0.941 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h ↔ MC05_Pluviometria(mm)_roll_sum_72h | corr = 0.915 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.922 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.913 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.916 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.928 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.946 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.919 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: MC06_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.938 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_6h ↔ AR30_Pluviometria(mm)_roll_sum_6h | corr = 0.938 | Eliminando: P_45_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_6h ↔ AR31_Pluviometria_(mm)_roll_sum_6h | corr = 0.924 | Eliminando: P_45_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.906 | Eliminando: AC16_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.940 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_6h_cbrt | corr = 0.933 | Eliminando: P_45_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_6h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.914 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.928 | Eliminando: P_45_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h ↔ AR28_Pluviometria(mm)_roll_sum_24h | corr = 0.918 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h ↔ AR30_Pluviometria(mm)_roll_sum_24h | corr = 0.961 | Eliminando: AR30_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h ↔ AR31_Pluviometria_(mm)_roll_sum_24h | corr = 0.954 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_24h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h ↔ AR32_Pluviometria(mm)_roll_sum_24h | corr = 0.938 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h ↔ AR34_Pluviometria(mm)_roll_sum_24h | corr = 0.916 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h ↔ E_33_Pluviometria(mm)_roll_sum_24h | corr = 0.936 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h ↔ MC05_Pluviometria(mm)_roll_sum_24h | corr = 0.902 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.940 | Eliminando: P_45_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.915 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.962 | Eliminando: P_45_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.958 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.941 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.916 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.923 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.949 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_24h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.926 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.947 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.947 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.972 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.969 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.957 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ AR33_Pluviometria(mm)_roll_sum_72h | corr = 0.911 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ AR34_Pluviometria(mm)_roll_sum_72h | corr = 0.943 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ E_33_Pluviometria(mm)_roll_sum_72h | corr = 0.957 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h ↔ MC05_Pluviometria(mm)_roll_sum_72h | corr = 0.932 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.956 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.938 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.973 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.969 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.958 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.941 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.945 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.966 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.947 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_45_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC06_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.908 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h ↔ AR30_Pluviometria(mm)_roll_sum_6h | corr = 0.951 | Eliminando: P_46_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h ↔ AR31_Pluviometria_(mm)_roll_sum_6h | corr = 0.951 | Eliminando: P_46_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h ↔ AR32_Pluviometria(mm)_roll_sum_6h | corr = 0.916 | Eliminando: P_46_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h ↔ P_45_Pluviometria(mm)_roll_sum_6h | corr = 0.928 | Eliminando: P_45_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.915 | Eliminando: AC16_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.954 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_6h_cbrt | corr = 0.959 | Eliminando: P_46_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.929 | Eliminando: P_46_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.918 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.904 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_6h_cbrt ↔ P_45_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.936 | Eliminando: P_45_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.932 | Eliminando: P_46_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h ↔ AR28_Pluviometria(mm)_roll_sum_24h | corr = 0.904 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h ↔ AR30_Pluviometria(mm)_roll_sum_24h | corr = 0.972 | Eliminando: AR30_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h ↔ AR31_Pluviometria_(mm)_roll_sum_24h | corr = 0.970 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_24h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h ↔ AR32_Pluviometria(mm)_roll_sum_24h | corr = 0.947 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h ↔ E_33_Pluviometria(mm)_roll_sum_24h | corr = 0.934 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h ↔ MC05_Pluviometria(mm)_roll_sum_24h | corr = 0.913 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h ↔ P_45_Pluviometria(mm)_roll_sum_24h | corr = 0.959 | Eliminando: P_45_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.945 | Eliminando: P_46_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.903 | Eliminando: AR28_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.971 | Eliminando: AR30_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.975 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.958 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.926 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.917 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.950 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.942 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_24h_cbrt ↔ P_45_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.960 | Eliminando: P_45_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.951 | Eliminando: AC16_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.940 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.982 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.979 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.958 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ AR33_Pluviometria(mm)_roll_sum_72h | corr = 0.904 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ AR34_Pluviometria(mm)_roll_sum_72h | corr = 0.926 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ E_33_Pluviometria(mm)_roll_sum_72h | corr = 0.958 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ MC05_Pluviometria(mm)_roll_sum_72h | corr = 0.940 | Eliminando: MC05_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h ↔ P_45_Pluviometria(mm)_roll_sum_72h | corr = 0.972 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.960 | Eliminando: AC16_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.929 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.979 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.983 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.969 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.947 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.941 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.966 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.959 | Eliminando: MC05_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC06_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.910 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_46_Pluviometria(mm)_roll_sum_72h_cbrt ↔ P_45_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.971 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h ↔ AR30_Pluviometria(mm)_roll_sum_6h | corr = 0.928 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h ↔ AR31_Pluviometria_(mm)_roll_sum_6h | corr = 0.935 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_6h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h ↔ AR32_Pluviometria(mm)_roll_sum_6h | corr = 0.964 | Eliminando: AR32_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h ↔ MC05_Pluviometria(mm)_roll_sum_6h | corr = 0.905 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h ↔ P_45_Pluviometria(mm)_roll_sum_6h | corr = 0.906 | Eliminando: P_45_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h ↔ P_46_Pluviometria(mm)_roll_sum_6h | corr = 0.941 | Eliminando: P_46_Pluviometria(mm)_roll_sum_6h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.924 | Eliminando: AR30_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_6h_cbrt | corr = 0.936 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_6h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.962 | Eliminando: AR32_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.903 | Eliminando: E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.918 | Eliminando: MC05_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h_cbrt ↔ P_45_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.910 | Eliminando: P_45_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_6h_cbrt ↔ P_46_Pluviometria(mm)_roll_sum_6h_cbrt | corr = 0.945 | Eliminando: P_46_Pluviometria(mm)_roll_sum_6h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ AC16_Pluviometria(mm)_roll_sum_24h | corr = 0.942 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ AR30_Pluviometria(mm)_roll_sum_24h | corr = 0.963 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ AR31_Pluviometria_(mm)_roll_sum_24h | corr = 0.965 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ AR32_Pluviometria(mm)_roll_sum_24h | corr = 0.974 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ AR33_Pluviometria(mm)_roll_sum_24h | corr = 0.906 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ AR34_Pluviometria(mm)_roll_sum_24h | corr = 0.909 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ E_33_Pluviometria(mm)_roll_sum_24h | corr = 0.944 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ MC05_Pluviometria(mm)_roll_sum_24h | corr = 0.942 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ P_45_Pluviometria(mm)_roll_sum_24h | corr = 0.952 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h ↔ P_46_Pluviometria(mm)_roll_sum_24h | corr = 0.965 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.935 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.955 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.962 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.976 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.939 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.913 | Eliminando: AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.942 | Eliminando: E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.952 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ P_45_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.948 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_24h_cbrt ↔ P_46_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.969 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ AC16_Pluviometria(mm)_roll_sum_72h | corr = 0.958 | Eliminando: P_47_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.932 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.976 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.976 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.975 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ AR33_Pluviometria(mm)_roll_sum_72h | corr = 0.934 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ AR34_Pluviometria(mm)_roll_sum_72h | corr = 0.942 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ E_33_Pluviometria(mm)_roll_sum_72h | corr = 0.964 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ MC05_Pluviometria(mm)_roll_sum_72h | corr = 0.960 | Eliminando: P_47_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ P_45_Pluviometria(mm)_roll_sum_72h | corr = 0.971 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h ↔ P_46_Pluviometria(mm)_roll_sum_72h | corr = 0.976 | Eliminando: P_47_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.952 | Eliminando: AC16_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR28_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.917 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.967 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.973 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.982 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.957 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.938 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.959 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.965 | Eliminando: MC05_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC06_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.919 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ P_45_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.963 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_47_Pluviometria(mm)_roll_sum_72h_cbrt ↔ P_46_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.977 | Eliminando: P_47_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h ↔ P_47_Pluviometria(mm)_roll_sum_24h | corr = 0.907 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.908 | Eliminando: AR30_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_24h_cbrt | corr = 0.915 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_24h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.920 | Eliminando: AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.919 | Eliminando: AR33_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.907 | Eliminando: MC05_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h_cbrt ↔ P_45_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.911 | Eliminando: P_45_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h_cbrt ↔ P_46_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.918 | Eliminando: P_46_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_24h_cbrt ↔ P_47_Pluviometria(mm)_roll_sum_24h_cbrt | corr = 0.929 | Eliminando: P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h ↔ AR30_Pluviometria(mm)_roll_sum_72h | corr = 0.904 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h ↔ AR31_Pluviometria_(mm)_roll_sum_72h | corr = 0.909 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.916 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h ↔ P_45_Pluviometria(mm)_roll_sum_72h | corr = 0.916 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h ↔ P_46_Pluviometria(mm)_roll_sum_72h | corr = 0.917 | Eliminando: P_46_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h ↔ P_47_Pluviometria(mm)_roll_sum_72h | corr = 0.933 | Eliminando: P_47_Pluviometria(mm)_roll_sum_72h
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AC16_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.926 | Eliminando: AC16_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR30_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.936 | Eliminando: AR30_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR31_Pluviometria_(mm)_roll_sum_72h_cbrt | corr = 0.943 | Eliminando: AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR32_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.944 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.944 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ AR34_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.917 | Eliminando: AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ E_33_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.932 | Eliminando: E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC05_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.934 | Eliminando: MC05_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ MC06_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.911 | Eliminando: MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ P_45_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.940 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ P_46_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.943 | Eliminando: P_48_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: P_48_Pluviometria(mm)_roll_sum_72h_cbrt ↔ P_47_Pluviometria(mm)_roll_sum_72h_cbrt | corr = 0.951 | Eliminando: P_48_Pluviometria(mm)_roll_sum_72h_cbrt
+Redundancia: Total precipitation_Media(mm)_roll_sum_6h_cbrt ↔ Total precipitation_Media(mm)_cbrt | corr = 0.926 | Eliminando: Total precipitation_Media(mm)_cbrt
+Redundancia: Total precipitation_Media(mm)_roll_sum_6h_cbrt ↔ Total precipitation_Maximo(mm)_cbrt | corr = 0.914 | Eliminando: Total precipitation_Maximo(mm)_cbrt
+Redundancia: Total precipitation_Media(mm)_roll_sum_72h ↔ AR28_Pluviometria(mm)_roll_sum_72h | corr = 0.903 | Eliminando: AR28_Pluviometria(mm)_roll_sum_72h
+Redundancia: Total precipitation_Media(mm)_roll_sum_72h ↔ AR32_Pluviometria(mm)_roll_sum_72h | corr = 0.915 | Eliminando: AR32_Pluviometria(mm)_roll_sum_72h
+Redundancia: Total precipitation_Media(mm)_roll_sum_72h ↔ AR33_Pluviometria(mm)_roll_sum_72h | corr = 0.901 | Eliminando: AR33_Pluviometria(mm)_roll_sum_72h
+Redundancia: Total precipitation_Media(mm)_roll_sum_72h ↔ MC05_Pluviometria(mm)_roll_sum_72h | corr = 0.909 | Eliminando: MC05_Pluviometria(mm)_roll_sum_72h
+Redundancia: Total precipitation_Media(mm)_roll_sum_72h ↔ P_45_Pluviometria(mm)_roll_sum_72h | corr = 0.901 | Eliminando: P_45_Pluviometria(mm)_roll_sum_72h
+Redundancia: Total precipitation_Media(mm)_roll_sum_72h ↔ P_46_Pluviometria(mm)_roll_sum_72h | corr = 0.902 | Eliminando: P_46_Pluviometria(mm)_roll_sum_72h
+Redundancia: Total precipitation_Media(mm)_roll_sum_72h ↔ P_47_Pluviometria(mm)_roll_sum_72h | corr = 0.911 | Eliminando: P_47_Pluviometria(mm)_roll_sum_72h
+Redundancia: Total precipitation_Maximo(mm)_roll_sum_6h ↔ Total precipitation_Media(mm)_roll_sum_6h | corr = 0.965 | Eliminando: Total precipitation_Maximo(mm)_roll_sum_6h
+Redundancia: Total precipitation_Maximo(mm)_roll_sum_6h_cbrt ↔ Total precipitation_Media(mm)_cbrt | corr = 0.909 | Eliminando: Total precipitation_Media(mm)_cbrt
+Redundancia: Total precipitation_Maximo(mm)_roll_sum_6h_cbrt ↔ Total precipitation_Maximo(mm)_cbrt | corr = 0.916 | Eliminando: Total precipitation_Maximo(mm)_roll_sum_6h_cbrt
+Redundancia: Total precipitation_Maximo(mm)_roll_sum_6h_cbrt ↔ Total precipitation_Media(mm)_roll_sum_6h_cbrt | corr = 0.988 | Eliminando: Total precipitation_Maximo(mm)_roll_sum_6h_cbrt
+Redundancia: Total precipitation_Maximo(mm)_roll_sum_24h ↔ Total precipitation_Media(mm)_roll_sum_24h | corr = 0.975 | Eliminando: Total precipitation_Maximo(mm)_roll_sum_24h
+Redundancia: Total precipitation_Maximo(mm)_roll_sum_24h_cbrt ↔ Total precipitation_Media(mm)_roll_sum_24h_cbrt | corr = 0.989 | Eliminando: Total precipitation_Maximo(mm)_roll_sum_24h_cbrt
+Redundancia: Total precipitation_Maximo(mm)_roll_sum_72h ↔ Total precipitation_Media(mm)_roll_sum_72h | corr = 0.980 | Eliminando: Total precipitation_Maximo(mm)_roll_sum_72h
+Redundancia: Total precipitation_Maximo(mm)_roll_sum_72h_cbrt ↔ Total precipitation_Media(mm)_roll_sum_72h_cbrt | corr = 0.989 | Eliminando: Total precipitation_Maximo(mm)_roll_sum_72h_cbrt
+
+Variables eliminadas por redundancia: 92
+  - 2 metre temperature_Media(C)
+  - AC16_Caudal_Canal(m3s)
+  - AC16_Pluviometria(mm)_roll_sum_6h_cbrt
+  - AC16_Pluviometria(mm)_roll_sum_72h
+  - AC16_Pluviometria(mm)_roll_sum_72h_cbrt
+  - AR28_Caudal_Rio(m3s)
+  - AR28_Pluviometria(mm)_roll_sum_24h
+  - AR28_Pluviometria(mm)_roll_sum_24h_cbrt
+  - AR28_Pluviometria(mm)_roll_sum_72h
+  - AR28_Pluviometria(mm)_roll_sum_72h_cbrt
+  - AR28_Temperatura_ambiente(degC)
+  - AR30_Caudal_Rio(m3s)_cbrt
+  - AR30_Pluviometria(mm)_cbrt
+  - AR30_Pluviometria(mm)_roll_sum_24h
+  - AR30_Pluviometria(mm)_roll_sum_24h_cbrt
+  - AR30_Pluviometria(mm)_roll_sum_6h
+  - AR30_Pluviometria(mm)_roll_sum_6h_cbrt
+  - AR30_Pluviometria(mm)_roll_sum_72h
+  - AR30_Pluviometria(mm)_roll_sum_72h_cbrt
+  - AR31_Pluviometria_(mm)
+  - AR31_Pluviometria_(mm)_roll_sum_24h
+  - AR31_Pluviometria_(mm)_roll_sum_24h_cbrt
+  - AR31_Pluviometria_(mm)_roll_sum_6h
+  - AR31_Pluviometria_(mm)_roll_sum_6h_cbrt
+  - AR31_Pluviometria_(mm)_roll_sum_72h
+  - AR31_Pluviometria_(mm)_roll_sum_72h_cbrt
+  - AR32_Caudal_Rio(m3s)
+  - AR32_Caudal_Rio(m3s)_cbrt
+  - AR32_Pluviometria(mm)_cbrt
+  - AR32_Pluviometria(mm)_roll_sum_24h
+  - AR32_Pluviometria(mm)_roll_sum_24h_cbrt
+  - AR32_Pluviometria(mm)_roll_sum_6h
+  - AR32_Pluviometria(mm)_roll_sum_6h_cbrt
+  - AR32_Pluviometria(mm)_roll_sum_72h
+  - AR32_Pluviometria(mm)_roll_sum_72h_cbrt
+  - AR33_Pluviometria(mm)_roll_sum_24h
+  - AR33_Pluviometria(mm)_roll_sum_24h_cbrt
+  - AR33_Pluviometria(mm)_roll_sum_6h_cbrt
+  - AR33_Pluviometria(mm)_roll_sum_72h
+  - AR33_Pluviometria(mm)_roll_sum_72h_cbrt
+  - AR34_Pluviometria(mm)_roll_sum_24h
+  - AR34_Pluviometria(mm)_roll_sum_24h_cbrt
+  - AR34_Pluviometria(mm)_roll_sum_72h
+  - AR34_Pluviometria(mm)_roll_sum_72h_cbrt
+  - E_33_Pluviometria(mm)
+  - E_33_Pluviometria(mm)_cbrt
+  - E_33_Pluviometria(mm)_roll_sum_24h
+  - E_33_Pluviometria(mm)_roll_sum_24h_cbrt
+  - E_33_Pluviometria(mm)_roll_sum_6h
+  - E_33_Pluviometria(mm)_roll_sum_6h_cbrt
+  - E_33_Pluviometria(mm)_roll_sum_72h
+  - E_33_Pluviometria(mm)_roll_sum_72h_cbrt
+  - Instantaneous 10 metre wind gust_Media(km/h)
+  - MC05_Cota_Rio(m)
+  - MC05_Pluviometria(mm)_roll_sum_24h
+  - MC05_Pluviometria(mm)_roll_sum_24h_cbrt
+  - MC05_Pluviometria(mm)_roll_sum_6h
+  - MC05_Pluviometria(mm)_roll_sum_6h_cbrt
+  - MC05_Pluviometria(mm)_roll_sum_72h
+  - MC05_Pluviometria(mm)_roll_sum_72h_cbrt
+  - MC06_Pluviometria(mm)_roll_sum_24h_cbrt
+  - MC06_Pluviometria(mm)_roll_sum_72h
+  - MC06_Pluviometria(mm)_roll_sum_72h_cbrt
+  - MC06_Temperatura_ambiente(degC)
+  - P_45_Pluviometria(mm)_roll_sum_24h
+  - P_45_Pluviometria(mm)_roll_sum_24h_cbrt
+  - P_45_Pluviometria(mm)_roll_sum_6h
+  - P_45_Pluviometria(mm)_roll_sum_6h_cbrt
+  - P_45_Pluviometria(mm)_roll_sum_72h
+  - P_45_Pluviometria(mm)_roll_sum_72h_cbrt
+  - P_46_Pluviometria(mm)_cbrt
+  - P_46_Pluviometria(mm)_roll_sum_24h
+  - P_46_Pluviometria(mm)_roll_sum_24h_cbrt
+  - P_46_Pluviometria(mm)_roll_sum_6h
+  - P_46_Pluviometria(mm)_roll_sum_6h_cbrt
+  - P_46_Pluviometria(mm)_roll_sum_72h
+  - P_47_Pluviometria(mm)
+  - P_47_Pluviometria(mm)_roll_sum_24h
+  - P_47_Pluviometria(mm)_roll_sum_24h_cbrt
+  - P_47_Pluviometria(mm)_roll_sum_72h
+  - P_47_Pluviometria(mm)_roll_sum_72h_cbrt
+  - P_48_Pluviometria(mm)_roll_sum_72h_cbrt
+  - Surface pressure_Media(mbar)
+  - Total precipitation_Maximo(mm)_cbrt
+  - Total precipitation_Maximo(mm)_roll_sum_24h
+  - Total precipitation_Maximo(mm)_roll_sum_24h_cbrt
+  - Total precipitation_Maximo(mm)_roll_sum_6h
+  - Total precipitation_Maximo(mm)_roll_sum_6h_cbrt
+  - Total precipitation_Maximo(mm)_roll_sum_72h
+  - Total precipitation_Maximo(mm)_roll_sum_72h_cbrt
+  - Total precipitation_Media(mm)
+  - Total precipitation_Media(mm)_cbrt

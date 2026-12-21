@@ -1,0 +1,48 @@
+===========================================================================
+  CLASIFICACION DE BRECHAS NaN (umbral corta/larga = 6h)
+===========================================================================
+Variable                                    Cortas  Largas  Max(h)  NaN tot
+---------------------------------------------------------------------------
+CaudalPozoRey(m3s)                             390      94      38    2,050
+CaudalEntrante1H(m3s)                        3,066      42      24    4,922
+CaudalEntrante6H(m3s)                        1,979     307      44    7,315
+CaudalVertido(m3s)                             610      38      27    1,293
+CotaEmbalse(msnm)                               13       0       1       13
+AC16_Caudal_Canal(m3s)                         561      12      27    1,306
+AC16_Pluviometria(mm)                            0       0       0        0
+AR28_Caudal_Rio(m3s)                           433     133      25    2,647
+AR28_Pluviometria(mm)                            0       0       0        0
+AR28_Temperatura_ambiente(degC)                  7       6      65      131
+AR30_Caudal_Rio(m3s)                           218      62      34    1,320
+AR30_Pluviometria(mm)                            0       0       0        0
+AR31_Caudal_Rio(m3s)                           256      65      18    1,339
+AR31_Pluviometria_(mm)                           0       0       0        0
+AR32_Caudal_Rio(m3s)                           264      66      26    1,428
+AR32_Pluviometria(mm)                            0       0       0        0
+AR33_Caudal_Rio(m3s)                           250      80      37    1,533
+AR33_Pluviometria(mm)                            0       0       0        0
+AR34_Caudal_Rio(m3s)                           396     106      27    2,190
+AR34_Pluviometria(mm)                            0       0       0        0
+E_33_Caudal_Salida(m3s)                        672      49      41    1,718
+E_33_Cota_Embalse(m)                             3       1       8       11
+E_33_Pluviometria(mm)                            0       0       0        0
+E_33_Volumen_Embalse(Hm3)                        0       0       0        0
+MC05_Cota_Rio(m)                                13       0       1       13
+MC05_Pluviometria(mm)                            0       0       0        0
+MC06_Cota_Rio(m)                                13       0       1       13
+MC06_Pluviometria(mm)                            0       0       0        0
+MC06_Temperatura_ambiente(degC)                 12      10   2,368    5,874
+P_45_Pluviometria(mm)                            0       0       0        0
+P_46_Pluviometria(mm)                            0       1      13       13
+P_47_Pluviometria(mm)                            0       0       0        0
+P_48_Pluviometria(mm)                            0       0       0        0
+Total precipitation_Media(mm)                    0       0       0        0
+Total precipitation_Maximo(mm)                   0       0       0        0
+Surface pressure_Media(mbar)                     0       0       0        0
+Surface pressure_Maximo(mbar)                    0       0       0        0
+2 metre temperature_Media(C)                     0       0       0        0
+2 metre temperature_Maximo(C)                    0       0       0        0
+Instantaneous 10 metre wind gust_Media(km/h)       0       0       0        0
+Instantaneous 10 metre wind gust_Maximo(km/h)       0       0       0        0
+===========================================================================
+Figura guardada: E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos/03.01.06 EDA/results/common\Fase5.1_gap_lengths.png

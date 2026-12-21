@@ -1,0 +1,33 @@
+======================================================================
+  CORRELACION CRUZADA (CCF) Y TIEMPO DE CONCENTRACION
+======================================================================
+AC16_Pluviometria(mm): Lag optimo = 31h | CCF max = 0.3317
+AR28_Pluviometria(mm): Lag optimo = 30h | CCF max = 0.3181
+AR30_Pluviometria(mm): Lag optimo = 33h | CCF max = 0.3705
+AR31_Pluviometria_(mm): Lag optimo = 33h | CCF max = 0.3640
+AR32_Pluviometria(mm): Lag optimo = 31h | CCF max = 0.3375
+AR33_Pluviometria(mm): Lag optimo = 31h | CCF max = 0.3074
+AR34_Pluviometria(mm): Lag optimo = 32h | CCF max = 0.3376
+E_33_Pluviometria(mm): Lag optimo = 30h | CCF max = 0.3378
+MC05_Pluviometria(mm): Lag optimo = 31h | CCF max = 0.3287
+MC06_Pluviometria(mm): Lag optimo = 29h | CCF max = 0.2703
+P_45_Pluviometria(mm): Lag optimo = 31h | CCF max = 0.3731
+P_46_Pluviometria(mm): Lag optimo = 32h | CCF max = 0.3923
+P_47_Pluviometria(mm): Lag optimo = 32h | CCF max = 0.3697
+P_48_Pluviometria(mm): Lag optimo = 31h | CCF max = 0.3628
+Total precipitation_Media(mm): Lag optimo = 39h | CCF max = 0.4161
+Total precipitation_Maximo(mm): Lag optimo = 39h | CCF max = 0.3888
+
+--- ANALISIS DE TRANSITO HIDRAULICO (CAUDALES AGUAS ARRIBA) ---
+CaudalPozoRey(m3s) (Aforo): Lag optimo = 14h | CCF max = 0.9475
+AC16_Caudal_Canal(m3s) (Aforo): Lag optimo = 72h | CCF max = -0.2681
+AR28_Caudal_Rio(m3s) (Aforo): Lag optimo = 12h | CCF max = 0.8761
+AR30_Caudal_Rio(m3s) (Aforo): Lag optimo = 20h | CCF max = 0.7320
+AR31_Caudal_Rio(m3s) (Aforo): Lag optimo = 22h | CCF max = 0.7889
+AR32_Caudal_Rio(m3s) (Aforo): Lag optimo = 21h | CCF max = 0.8310
+AR33_Caudal_Rio(m3s) (Aforo): Lag optimo = 18h | CCF max = 0.8613
+AR34_Caudal_Rio(m3s) (Aforo): Lag optimo = 19h | CCF max = 0.7980
+
+Tiempo de concentración estimado (Tc): Mediana = 31h, Máximo = 39h
+Lookback mínimo LSTM recomendado: >= 39h
+Figura guardada: E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso2\Fase7.2_ccf.png

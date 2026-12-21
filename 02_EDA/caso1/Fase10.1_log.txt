@@ -1,0 +1,183 @@
+======================================================================
+  FASE 10.1 — GENERACIÓN DE GRÁFICAS EXPLICATIVAS (CASO 1)
+======================================================================
+Variables físicas base seleccionadas para graficar (29): ['CaudalPozoRey(m3s)', 'AC16_Caudal_Canal(m3s)', 'AR28_Caudal_Rio(m3s)', 'AR30_Caudal_Rio(m3s)', 'AR31_Caudal_Rio(m3s)', 'AR34_Caudal_Rio(m3s)', 'E_33_Caudal_Salida(m3s)', 'AC16_Pluviometria(mm)', 'AR28_Pluviometria(mm)', 'AR30_Pluviometria(mm)', 'AR31_Pluviometria_(mm)', 'AR32_Pluviometria(mm)', 'AR34_Pluviometria(mm)', 'E_33_Pluviometria(mm)', 'P_45_Pluviometria(mm)', 'P_46_Pluviometria(mm)', 'P_47_Pluviometria(mm)', 'MC05_Pluviometria(mm)', 'Total precipitation_Media(mm)', 'Total precipitation_Maximo(mm)', 'AR28_Temperatura_ambiente(degC)', '2 metre temperature_Media(C)', '2 metre temperature_Maximo(C)', 'Surface pressure_Media(mbar)', 'Surface pressure_Maximo(mbar)', 'Instantaneous 10 metre wind gust_Media(km/h)', 'Instantaneous 10 metre wind gust_Maximo(km/h)', 'E_33_Cota_Embalse(m)', 'E_33_Volumen_Embalse(Hm3)']
+
+Generando matriz de correlación para las 29 variables físicas base...
+[IMG] Fase10.1_MatrizCorrelacion.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: CaudalPozoRey(m3s)
+[IMG] Fase1.1_CaudalPozoRey(m3s)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_CaudalPozoRey(m3s)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_CaudalPozoRey(m3s)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_CaudalPozoRey(m3s)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AC16_Caudal_Canal(m3s)
+[IMG] Fase1.1_AC16_Caudal_Canal(m3s)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AC16_Caudal_Canal(m3s)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AC16_Caudal_Canal(m3s)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AC16_Caudal_Canal(m3s)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR28_Caudal_Rio(m3s)
+[IMG] Fase1.1_AR28_Caudal_Rio(m3s)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Caudal_Rio(m3s)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Caudal_Rio(m3s)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Caudal_Rio(m3s)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR30_Caudal_Rio(m3s)
+[IMG] Fase1.1_AR30_Caudal_Rio(m3s)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR30_Caudal_Rio(m3s)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR30_Caudal_Rio(m3s)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR30_Caudal_Rio(m3s)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR31_Caudal_Rio(m3s)
+[IMG] Fase1.1_AR31_Caudal_Rio(m3s)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR31_Caudal_Rio(m3s)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR31_Caudal_Rio(m3s)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR31_Caudal_Rio(m3s)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR34_Caudal_Rio(m3s)
+[IMG] Fase1.1_AR34_Caudal_Rio(m3s)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR34_Caudal_Rio(m3s)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR34_Caudal_Rio(m3s)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR34_Caudal_Rio(m3s)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: E_33_Caudal_Salida(m3s)
+[IMG] Fase1.1_E_33_Caudal_Salida(m3s)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Caudal_Salida(m3s)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Caudal_Salida(m3s)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Caudal_Salida(m3s)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AC16_Pluviometria(mm)
+[IMG] Fase1.1_AC16_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AC16_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AC16_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AC16_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR28_Pluviometria(mm)
+[IMG] Fase1.1_AR28_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR30_Pluviometria(mm)
+[IMG] Fase1.1_AR30_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR30_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR30_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR30_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR31_Pluviometria_(mm)
+[IMG] Fase1.1_AR31_Pluviometria_(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR31_Pluviometria_(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR31_Pluviometria_(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR31_Pluviometria_(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR32_Pluviometria(mm)
+[IMG] Fase1.1_AR32_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR32_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR32_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR32_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR34_Pluviometria(mm)
+[IMG] Fase1.1_AR34_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR34_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR34_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR34_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: E_33_Pluviometria(mm)
+[IMG] Fase1.1_E_33_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: P_45_Pluviometria(mm)
+[IMG] Fase1.1_P_45_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_45_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_45_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_45_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: P_46_Pluviometria(mm)
+[IMG] Fase1.1_P_46_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_46_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_46_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_46_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: P_47_Pluviometria(mm)
+[IMG] Fase1.1_P_47_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_47_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_47_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_P_47_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: MC05_Pluviometria(mm)
+[IMG] Fase1.1_MC05_Pluviometria(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_MC05_Pluviometria(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_MC05_Pluviometria(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_MC05_Pluviometria(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: Total precipitation_Media(mm)
+[IMG] Fase1.1_Total precipitation_Media(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Total precipitation_Media(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Total precipitation_Media(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Total precipitation_Media(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: Total precipitation_Maximo(mm)
+[IMG] Fase1.1_Total precipitation_Maximo(mm)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Total precipitation_Maximo(mm)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Total precipitation_Maximo(mm)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Total precipitation_Maximo(mm)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: AR28_Temperatura_ambiente(degC)
+[IMG] Fase1.1_AR28_Temperatura_ambiente(degC)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Temperatura_ambiente(degC)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Temperatura_ambiente(degC)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_AR28_Temperatura_ambiente(degC)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: 2 metre temperature_Media(C)
+[IMG] Fase1.1_2 metre temperature_Media(C)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_2 metre temperature_Media(C)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_2 metre temperature_Media(C)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_2 metre temperature_Media(C)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: 2 metre temperature_Maximo(C)
+[IMG] Fase1.1_2 metre temperature_Maximo(C)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_2 metre temperature_Maximo(C)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_2 metre temperature_Maximo(C)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_2 metre temperature_Maximo(C)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: Surface pressure_Media(mbar)
+[IMG] Fase1.1_Surface pressure_Media(mbar)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Surface pressure_Media(mbar)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Surface pressure_Media(mbar)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Surface pressure_Media(mbar)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: Surface pressure_Maximo(mbar)
+[IMG] Fase1.1_Surface pressure_Maximo(mbar)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Surface pressure_Maximo(mbar)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Surface pressure_Maximo(mbar)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Surface pressure_Maximo(mbar)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: Instantaneous 10 metre wind gust_Media(km/h)
+[IMG] Fase1.1_Instantaneous 10 metre wind gust_Media(km_h)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Instantaneous 10 metre wind gust_Media(km_h)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Instantaneous 10 metre wind gust_Media(km_h)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Instantaneous 10 metre wind gust_Media(km_h)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: Instantaneous 10 metre wind gust_Maximo(km/h)
+[IMG] Fase1.1_Instantaneous 10 metre wind gust_Maximo(km_h)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Instantaneous 10 metre wind gust_Maximo(km_h)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Instantaneous 10 metre wind gust_Maximo(km_h)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_Instantaneous 10 metre wind gust_Maximo(km_h)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: E_33_Cota_Embalse(m)
+[IMG] Fase1.1_E_33_Cota_Embalse(m)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Cota_Embalse(m)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Cota_Embalse(m)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Cota_Embalse(m)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Procesando variable: E_33_Volumen_Embalse(Hm3)
+[IMG] Fase1.1_E_33_Volumen_Embalse(Hm3)_Boxplot.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Volumen_Embalse(Hm3)_Histograma.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Volumen_Embalse(Hm3)_HeatmapMesVsAnio.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+[IMG] Fase1.1_E_33_Volumen_Embalse(Hm3)_SerieTemporal.png guardada en E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos\03.01.06 EDA\results\caso1\Fase10.1_gráficas_variables.
+
+Fase 10.1 completada. Todas las gráficas se han guardado con éxito.

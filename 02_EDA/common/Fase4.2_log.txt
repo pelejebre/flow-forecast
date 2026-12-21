@@ -1,0 +1,59 @@
+======================================================================
+  DETECCION UNIVARIANTE — Rolling IQR (ventana 7 dias)
+======================================================================
+Variable                                    Flagged  % datos
+----------------------------------------------------------------------
+CaudalPozoRey(m3s)                            2,256    2.00%
+CaudalEntrante1H(m3s)                         4,520    4.00%
+CaudalEntrante6H(m3s)                         3,639    3.32%
+CaudalVertido(m3s)                              618    0.55%
+CotaEmbalse(msnm)                               453    0.40%
+AC16_Caudal_Canal(m3s)                          350    0.31%
+AC16_Pluviometria(mm)                         1,710    1.51%
+AR28_Caudal_Rio(m3s)                          3,159    2.79%
+AR28_Pluviometria(mm)                         1,214    1.07%
+AR28_Temperatura_ambiente(degC)                 433    0.38%
+AR30_Caudal_Rio(m3s)                          2,143    1.90%
+AR30_Pluviometria(mm)                         1,788    1.58%
+AR31_Caudal_Rio(m3s)                          2,530    2.24%
+AR31_Pluviometria_(mm)                        1,972    1.74%
+AR32_Caudal_Rio(m3s)                          2,647    2.34%
+AR32_Pluviometria(mm)                         1,744    1.54%
+AR33_Caudal_Rio(m3s)                          2,494    2.21%
+AR33_Pluviometria(mm)                         1,568    1.39%
+AR34_Caudal_Rio(m3s)                          3,425    3.03%
+AR34_Pluviometria(mm)                         1,438    1.27%
+E_33_Caudal_Salida(m3s)                       1,015    0.90%
+E_33_Cota_Embalse(m)                            141    0.12%
+E_33_Pluviometria(mm)                         1,490    1.32%
+E_33_Volumen_Embalse(Hm3)                       159    0.14%
+MC05_Cota_Rio(m)                              1,383    1.22%
+MC05_Pluviometria(mm)                         1,373    1.21%
+MC06_Cota_Rio(m)                              1,778    1.57%
+MC06_Pluviometria(mm)                           882    0.78%
+MC06_Temperatura_ambiente(degC)                 359    0.33%
+P_45_Pluviometria(mm)                         1,954    1.73%
+P_46_Pluviometria(mm)                         2,374    2.10%
+P_47_Pluviometria(mm)                         2,105    1.86%
+P_48_Pluviometria(mm)                         2,804    2.48%
+Total precipitation_Media(mm)                10,368    9.17%
+Total precipitation_Maximo(mm)                9,656    8.54%
+Surface pressure_Media(mbar)                    348    0.31%
+Surface pressure_Maximo(mbar)                   402    0.36%
+2 metre temperature_Media(C)                    191    0.17%
+2 metre temperature_Maximo(C)                   169    0.15%
+Instantaneous 10 metre wind gust_Media(km/h)    1,423    1.26%
+Instantaneous 10 metre wind gust_Maximo(km/h)    1,410    1.25%
+----------------------------------------------------------------------
+Variables analizadas: 41
+
+  DETECCION UNIVARIANTE — Rolling MAD (variables Nivel)
+----------------------------------------------------------------------
+CotaEmbalse(msnm)                               609 flagged (MAD, |z|>3.5)
+E_33_Cota_Embalse(m)                          5,464 flagged (MAD, |z|>3.5)
+E_33_Volumen_Embalse(Hm3)                     4,789 flagged (MAD, |z|>3.5)
+MC05_Cota_Rio(m)                              5,452 flagged (MAD, |z|>3.5)
+MC06_Cota_Rio(m)                              6,543 flagged (MAD, |z|>3.5)
+======================================================================
+
+Figura guardada: E:\Documentos\_HD_BackUp Rober\Rober\1 Formación\2022-... Doctorado\Proyecto\_PhD\03.01 Datos/03.01.06 EDA/results/common\Fase4.2_outliers_iqr.png

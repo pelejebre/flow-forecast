@@ -1,0 +1,63 @@
+{
+  "experiment": "Exp019",
+  "decision": "ESCENARIO A: TRANSFORMER SUPERA A TCN (NUEVO CANDIDATO DE REFERENCIA)",
+  "best_transformer_seed": 21,
+  "official_project_candidate_architecture": "Transformer Exp019",
+  "official_project_candidate_seed": 21,
+  "official_project_candidate_checkpoint": "best_model_exp019_transformer_seed021.pt",
+  "timestamp_decision_utc": "2026-09-25T22:02:28.806932+00:00",
+  "decision_criteria_validation": {
+    "mean_delta_kge_global": 0.03529443362485951,
+    "kge_wins_seeds": 5,
+    "mean_reduction_rmse_pct": 5.439292475880654,
+    "rmse_wins_seeds": 4,
+    "all_safeguards_pass": true,
+    "safeguards_detail": {
+      "global": {
+        "mean_transformer_kge": 0.9228466554674689,
+        "mean_tcn_kge": 0.8875522218426095,
+        "delta_kge": 0.0352944336248594,
+        "mean_transformer_rmse": 10.767508330693644,
+        "mean_tcn_rmse": 11.386873694813678,
+        "delta_rmse_pct": -5.439292475880654,
+        "pass": true
+      },
+      "early_t1_t12": {
+        "mean_transformer_kge": 0.9499503499950299,
+        "mean_tcn_kge": 0.9077227197337263,
+        "delta_kge": 0.042227630261303606,
+        "mean_transformer_rmse": 8.447950258793616,
+        "mean_tcn_rmse": 9.181755705356558,
+        "delta_rmse_pct": -7.991994887588283,
+        "pass": true
+      },
+      "late_t13_t24": {
+        "mean_transformer_kge": 0.8929235796099808,
+        "mean_tcn_kge": 0.8621738349288541,
+        "delta_kge": 0.03074974468112668,
+        "mean_transformer_rmse": 12.661199444045653,
+        "mean_tcn_rmse": 13.227404244208524,
+        "delta_rmse_pct": -4.280543557219677,
+        "pass": true
+      },
+      "t1": {
+        "mean_transformer_kge": 0.9613743767381464,
+        "mean_tcn_kge": 0.9174748714327414,
+        "delta_kge": 0.043899505305404984,
+        "mean_transformer_rmse": 5.598402378412727,
+        "mean_tcn_rmse": 7.952299887254169,
+        "delta_rmse_pct": -29.60021053298348,
+        "pass": true
+      },
+      "t24": {
+        "mean_transformer_kge": 0.8589491856378532,
+        "mean_tcn_kge": 0.8303295287241619,
+        "delta_kge": 0.028619656913691283,
+        "mean_transformer_rmse": 14.309784970068986,
+        "mean_tcn_rmse": 14.933803698434625,
+        "delta_rmse_pct": -4.178565226694721,
+        "pass": true
+      }
+    }
+  }
+}

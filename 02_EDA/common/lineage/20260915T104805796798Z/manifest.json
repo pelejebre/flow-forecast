@@ -1,0 +1,105 @@
+{
+  "schema": "EDA-MI-10/diagnostic_lineage_v1",
+  "version": "20260915T104805796798Z",
+  "status": "complete",
+  "ready_for_training": false,
+  "mask_status": "incomplete_upstream_provenance_unknown",
+  "mask_semantics": {
+    "true": "not assigned without original provenance",
+    "false": "known modification, absence, nonfinite or verified documented plateau",
+    "null": "unknown; must be excluded from official metric pairs"
+  },
+  "consumer_implemented": false,
+  "causality_remediated": false,
+  "source_path": "E:\\Documentos\\_HD_BackUp Rober\\Rober\\1 Formación\\2022-... Doctorado\\Proyecto\\_PhD\\03.01 Datos\\03.01.06 EDA\\_(2026-05)_Histórico HISVAR + SAIH + COPERNICUS desde 2012_sin_tratar.csv",
+  "source_sha256": "b070b067607a964da1b225bcf6baaddbfd564bc723c7540bb0f04ac460d321aa",
+  "source_is_original_observation_certified": false,
+  "train_end_exclusive": "2020-10-01 00:00:00",
+  "validation_end_exclusive": "2022-10-01 00:00:00",
+  "n_source_rows": 113088,
+  "physical_columns": [
+    "CaudalPozoRey(m3s)",
+    "CaudalEntrante1H(m3s)",
+    "CaudalEntrante6H(m3s)",
+    "CaudalVertido(m3s)",
+    "CotaEmbalse(msnm)",
+    "AC16_Caudal_Canal(m3s)",
+    "AC16_Pluviometria(mm)",
+    "AR28_Caudal_Rio(m3s)",
+    "AR28_Pluviometria(mm)",
+    "AR28_Temperatura_ambiente(degC)",
+    "AR30_Caudal_Rio(m3s)",
+    "AR30_Pluviometria(mm)",
+    "AR31_Caudal_Rio(m3s)",
+    "AR31_Pluviometria_(mm)",
+    "AR32_Caudal_Rio(m3s)",
+    "AR32_Pluviometria(mm)",
+    "AR33_Caudal_Rio(m3s)",
+    "AR33_Pluviometria(mm)",
+    "AR34_Caudal_Rio(m3s)",
+    "AR34_Pluviometria(mm)",
+    "E_33_Caudal_Salida(m3s)",
+    "E_33_Cota_Embalse(m)",
+    "E_33_Pluviometria(mm)",
+    "E_33_Volumen_Embalse(Hm3)",
+    "E_50_Direccion_Viento(deg)",
+    "E_50_Humedad()",
+    "E_50_Pluviometria(mm)",
+    "E_50_Presion_Atmosferica(mbar)",
+    "E_50_Temperatura_ambiente(degC)",
+    "E_50_Velocidad_Viento(kmh)",
+    "MC05_Cota_Rio(m)",
+    "MC05_Pluviometria(mm)",
+    "MC06_Cota_Rio(m)",
+    "MC06_Direccion_Viento(deg)",
+    "MC06_Humedad()",
+    "MC06_Pluviometria(mm)",
+    "MC06_Presion_Atmosferica(mbar)",
+    "MC06_Temperatura_ambiente(degC)",
+    "MC06_Velocidad_Viento(kmh)",
+    "P_45_Pluviometria(mm)",
+    "P_46_Pluviometria(mm)",
+    "P_47_Pluviometria(mm)",
+    "P_48_Pluviometria(mm)",
+    "Total precipitation_Media(mm)",
+    "Total precipitation_Maximo(mm)",
+    "Surface pressure_Media(mbar)",
+    "Surface pressure_Maximo(mbar)",
+    "2 metre temperature_Media(C)",
+    "2 metre temperature_Maximo(C)",
+    "Instantaneous 10 metre wind gust_Media(km/h)",
+    "Instantaneous 10 metre wind gust_Maximo(km/h)"
+  ],
+  "case_catalog_join_status": "pending; summary covers all physical source columns",
+  "calendars": "not source measurements; deterministic features defined in case notebooks",
+  "plateau_308h_verified_in_source": true,
+  "upstream_processing_status": "unknown_for_all_cells",
+  "operation_counts_overlap": true,
+  "unique_modified_counts_are_union": true,
+  "files": {
+    "events": {
+      "name": "lineage_events.csv",
+      "sha256": "9cac68e8bdd146b0de5ce2817f35af14510c483a5b754df56d676d8e13cedbc5"
+    },
+    "summary": {
+      "name": "lineage_summary_by_partition.csv",
+      "sha256": "a8729ece67c072e7735d729bcc521c8e024c1d913ad483b749b932e4f66928b7"
+    },
+    "operations": {
+      "name": "lineage_operations_by_partition.csv",
+      "sha256": "9b727084a45e5b2d90afc10acfa2db10fb16c1e0b159421858fd7f72cb961d5d"
+    },
+    "mask": {
+      "name": "eval_mask_observed_provisional.csv",
+      "sha256": "bbeac77374e2ceb267e3fb53cf5667b8ed614c862059ff4a9abc290a4a86f932"
+    },
+    "mask_test": {
+      "name": "eval_mask_observed_provisional_test.csv",
+      "sha256": "984cbfe72237f03663afce007fd5354b2a94997560e0204605e6436a9beea06b"
+    },
+    "source": {
+      "name": "source_snapshot_after_reindex.csv",
+      "sha256": "b669bd46c2106ee1dce67a9b48a7e304eca12ab94d7ab0df1c53e56d1d11539a"
+    }
+  }
+}

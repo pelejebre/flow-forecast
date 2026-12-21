@@ -1,0 +1,39 @@
+# Python target
+# Requiere Python 3.10.x (probado en 3.10.16)
+
+# Datos, Análisis Exploratorio (EDA) y Estadística
+pandas          # Manipulación y análisis de datos (DataFrames), I/O CSV
+numpy           # Álgebra numérica y arrays (base para cálculos científicos)
+python-dotenv   # Cargar variables de entorno desde .env (configuración)
+matplotlib      # Gráficas estáticas y figuras (EDA y evaluación)
+seaborn         # Visualizaciones estadísticas de alto nivel (basado en matplotlib)
+scipy           # Funciones científicas (estadística, interpolación, señal)
+scikit-learn    # Preprocesado (StandardScaler, MinMaxScaler) y métricas
+statsmodels     # Análisis temporal, descomposición, ACF/PACF y tests (ADF, KPSS)
+pymannkendall   # Test de tendencia monótona de Mann-Kendall (estacionariedad)
+Unidecode       # Normalización de texto (eliminar acentos/diacríticos)
+joblib          # Serialización de escaladores y artefactos (.pkl)
+
+# Notebook / Kernel
+ipython         # Utilidades interactivas (IPython.display) usadas en cuadernos y scripts
+ipykernel       # Kernel para ejecutar los cuadernos Jupyter (.ipynb)
+jupyterlab      # Entorno Jupyter Lab para trabajar con los cuadernos
+nbformat>=4.2.0 # Formato y manipulación de cuadernos (.ipynb)
+
+# Entrenamiento Deep Learning (PyTorch)
+torch           # Framework DL (PyTorch). Instalar variante con CUDA compatible (ej. cuda12) para GPU
+tensorboard     # Logging de métricas durante el entrenamiento (torch.utils.tensorboard.SummaryWriter)
+setuptools<82   # Requerido por TensorBoard (evita fallo por remoción de pkg_resources en setuptools v82)
+
+# Visualización de Modelos y Exportación
+torchview       # Visualización dinámica de la arquitectura de la red (PDF/PNG)
+onnx            # Exportación estándar de redes neuronales para inspección en Netron
+graphviz        # Interfaz Python para Graphviz (usado para renderizar diagramas de torchview)
+# Nota: Para renderizar los grafos de Torchview en local, se requiere el motor Graphviz ('dot').
+# Se recomienda instalarlo en Conda vía: conda install -c conda-forge graphviz python-graphviz
+
+# Datos meteorológicos / Copernicus (descarga y lectura GRIB ERA5)
+cdsapi>=0.7.7   # Cliente API de Copernicus Climate Data Store (descarga ERA5)
+pygrib          # Lectura directa de ficheros GRIB de ERA5
+# Nota: pygrib suele requerir dependencias nativas (libeccodes).
+# En entornos Conda se recomienda: conda install -c conda-forge eccodes pygrib cdsapi

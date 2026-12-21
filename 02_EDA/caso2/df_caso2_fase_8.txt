@@ -1,0 +1,92 @@
+Columnas del DataFrame tras Fase 8
+Total: 89 columnas | 113088 filas
+============================================================
+  1. CaudalPozoRey(m3s)
+  2. AC16_Pluviometria(mm)
+  3. AR28_Pluviometria(mm)
+  4. AR30_Caudal_Rio(m3s)
+  5. AR30_Pluviometria(mm)
+  6. AR31_Caudal_Rio(m3s)
+  7. AR32_Pluviometria(mm)
+  8. AR33_Caudal_Rio(m3s)
+  9. AR33_Pluviometria(mm)
+ 10. AR34_Caudal_Rio(m3s)
+ 11. AR34_Pluviometria(mm)
+ 12. MC05_Pluviometria(mm)
+ 13. MC06_Cota_Rio(m)
+ 14. MC06_Pluviometria(mm)
+ 15. P_45_Pluviometria(mm)
+ 16. P_46_Pluviometria(mm)
+ 17. P_48_Pluviometria(mm)
+ 18. Total precipitation_Maximo(mm)
+ 19. Surface pressure_Maximo(mbar)
+ 20. 2 metre temperature_Maximo(C)
+ 21. Instantaneous 10 metre wind gust_Maximo(km/h)
+ 22. flag_isolation_forest
+ 23. flag_lof
+ 24. is_outlier_iqr_any
+ 25. is_spike
+ 26. is_anomaly_multivar
+ 27. CaudalEntrante1H(m3s)
+ 28. AC16_Pluviometria(mm)_cbrt
+ 29. AR28_Pluviometria(mm)_cbrt
+ 30. AR31_Pluviometria_(mm)_cbrt
+ 31. AR33_Pluviometria(mm)_cbrt
+ 32. AR34_Pluviometria(mm)_cbrt
+ 33. MC05_Pluviometria(mm)_cbrt
+ 34. MC06_Pluviometria(mm)_cbrt
+ 35. P_45_Pluviometria(mm)_cbrt
+ 36. P_47_Pluviometria(mm)_cbrt
+ 37. P_48_Pluviometria(mm)_cbrt
+ 38. CaudalPozoRey(m3s)_cbrt
+ 39. AC16_Caudal_Canal(m3s)_cbrt
+ 40. AR28_Caudal_Rio(m3s)_cbrt
+ 41. AR31_Caudal_Rio(m3s)_cbrt
+ 42. AR33_Caudal_Rio(m3s)_cbrt
+ 43. AR34_Caudal_Rio(m3s)_cbrt
+ 44. CaudalEntrante1H(m3s)_cbrt
+ 45. flag_rain_AC16_Pluviometria(mm)
+ 46. flag_rain_AR28_Pluviometria(mm)
+ 47. flag_rain_AR30_Pluviometria(mm)
+ 48. flag_rain_AR31_Pluviometria_(mm)
+ 49. flag_rain_AR32_Pluviometria(mm)
+ 50. flag_rain_AR33_Pluviometria(mm)
+ 51. flag_rain_AR34_Pluviometria(mm)
+ 52. flag_rain_E_33_Pluviometria(mm)
+ 53. flag_rain_MC05_Pluviometria(mm)
+ 54. flag_rain_MC06_Pluviometria(mm)
+ 55. flag_rain_P_45_Pluviometria(mm)
+ 56. flag_rain_P_46_Pluviometria(mm)
+ 57. flag_rain_P_47_Pluviometria(mm)
+ 58. flag_rain_P_48_Pluviometria(mm)
+ 59. flag_rain_Total precipitation_Media(mm)
+ 60. flag_rain_Total precipitation_Maximo(mm)
+ 61. AC16_Pluviometria(mm)_roll_sum_6h
+ 62. AC16_Pluviometria(mm)_roll_sum_24h
+ 63. AC16_Pluviometria(mm)_roll_sum_24h_cbrt
+ 64. AR28_Pluviometria(mm)_roll_sum_6h
+ 65. AR28_Pluviometria(mm)_roll_sum_6h_cbrt
+ 66. AR33_Pluviometria(mm)_roll_sum_6h
+ 67. AR34_Pluviometria(mm)_roll_sum_6h
+ 68. AR34_Pluviometria(mm)_roll_sum_6h_cbrt
+ 69. MC06_Pluviometria(mm)_roll_sum_6h
+ 70. MC06_Pluviometria(mm)_roll_sum_6h_cbrt
+ 71. MC06_Pluviometria(mm)_roll_sum_24h
+ 72. P_46_Pluviometria(mm)_roll_sum_72h_cbrt
+ 73. P_47_Pluviometria(mm)_roll_sum_6h
+ 74. P_47_Pluviometria(mm)_roll_sum_6h_cbrt
+ 75. P_48_Pluviometria(mm)_roll_sum_6h
+ 76. P_48_Pluviometria(mm)_roll_sum_6h_cbrt
+ 77. P_48_Pluviometria(mm)_roll_sum_24h
+ 78. P_48_Pluviometria(mm)_roll_sum_24h_cbrt
+ 79. P_48_Pluviometria(mm)_roll_sum_72h
+ 80. Total precipitation_Media(mm)_roll_sum_6h
+ 81. Total precipitation_Media(mm)_roll_sum_6h_cbrt
+ 82. Total precipitation_Media(mm)_roll_sum_24h
+ 83. Total precipitation_Media(mm)_roll_sum_24h_cbrt
+ 84. Total precipitation_Media(mm)_roll_sum_72h
+ 85. Total precipitation_Media(mm)_roll_sum_72h_cbrt
+ 86. hour_sin
+ 87. hour_cos
+ 88. doy_sin
+ 89. doy_cos

@@ -1,0 +1,71 @@
+{
+  "experiment": "Exp019",
+  "timestamp_utc": "2026-09-25T22:02:21.595355+00:00",
+  "runs": [
+    {
+      "seed": 7,
+      "architecture": "Transformer",
+      "epochs_trained": 44,
+      "best_epoch": 24,
+      "best_val_kge": 0.9163307694123479,
+      "duration_s": 104.55134985502809,
+      "power_mean_w": 161.94401960784316,
+      "power_max_w": 169.56,
+      "energy_wh": 4.703184958596983,
+      "vram_max_gb": 0.21174049377441406,
+      "checkpoint": "/home/pelejebre/laboratorio-ia/workspace/_PhD/04. Modelado/models/checkpoints/best_model_exp019_transformer_seed007.pt"
+    },
+    {
+      "seed": 21,
+      "architecture": "Transformer",
+      "epochs_trained": 54,
+      "best_epoch": 34,
+      "best_val_kge": 0.9363583863797923,
+      "duration_s": 124.82198718201835,
+      "power_mean_w": 166.7059836065574,
+      "power_max_w": 171.9,
+      "energy_wh": 5.780158930250963,
+      "vram_max_gb": 0.20600318908691406,
+      "checkpoint": "/home/pelejebre/laboratorio-ia/workspace/_PhD/04. Modelado/models/checkpoints/best_model_exp019_transformer_seed021.pt"
+    },
+    {
+      "seed": 42,
+      "architecture": "Transformer",
+      "epochs_trained": 28,
+      "best_epoch": 8,
+      "best_val_kge": 0.9183160086982755,
+      "duration_s": 64.36001677700551,
+      "power_mean_w": 167.27968253968248,
+      "power_max_w": 171.96,
+      "energy_wh": 2.9905897707517,
+      "vram_max_gb": 0.20734643936157227,
+      "checkpoint": "/home/pelejebre/laboratorio-ia/workspace/_PhD/04. Modelado/models/checkpoints/best_model_exp019_transformer_seed042.pt"
+    },
+    {
+      "seed": 77,
+      "architecture": "Transformer",
+      "epochs_trained": 62,
+      "best_epoch": 42,
+      "best_val_kge": 0.9259844021722317,
+      "duration_s": 143.02993737795623,
+      "power_mean_w": 167.4427857142857,
+      "power_max_w": 172.9,
+      "energy_wh": 6.652591987529118,
+      "vram_max_gb": 0.21170997619628906,
+      "checkpoint": "/home/pelejebre/laboratorio-ia/workspace/_PhD/04. Modelado/models/checkpoints/best_model_exp019_transformer_seed077.pt"
+    },
+    {
+      "seed": 123,
+      "architecture": "Transformer",
+      "epochs_trained": 39,
+      "best_epoch": 19,
+      "best_val_kge": 0.917243710250872,
+      "duration_s": 90.94849340600194,
+      "power_mean_w": 167.59831460674158,
+      "power_max_w": 172.49,
+      "energy_wh": 4.234115058574521,
+      "vram_max_gb": 0.21174049377441406,
+      "checkpoint": "/home/pelejebre/laboratorio-ia/workspace/_PhD/04. Modelado/models/checkpoints/best_model_exp019_transformer_seed123.pt"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+======================================================================
+  CLIPPING POR PERCENTILES
+======================================================================
+Variable                                      p_low   p_high  Clipped
+----------------------------------------------------------------------
+CaudalPozoRey(m3s)                            0.010  273.764    3,958
+CaudalEntrante1H(m3s)                         0.000  541.395    6,004
+CaudalEntrante6H(m3s)                         0.000  522.679    8,373
+CaudalVertido(m3s)                            0.000  492.779    2,411
+AC16_Caudal_Canal(m3s)                        0.000    6.076    2,420
+AR28_Caudal_Rio(m3s)                          0.010   15.405    3,943
+AR30_Caudal_Rio(m3s)                          0.095   41.857    3,555
+AR31_Caudal_Rio(m3s)                          0.000   21.185    2,457
+AR32_Caudal_Rio(m3s)                          0.050   27.960    3,643
+AR33_Caudal_Rio(m3s)                          0.000   41.340    2,647
+AR34_Caudal_Rio(m3s)                          0.020   15.229    4,065
+E_33_Caudal_Salida(m3s)                       0.000  190.701    2,832
+AC16_Pluviometria(mm)                         0.000    4.200      543
+AR28_Pluviometria(mm)                         0.000    3.000      532
+AR30_Pluviometria(mm)                         0.000    5.000      557
+AR31_Pluviometria_(mm)                        0.000    5.200      536
+AR32_Pluviometria(mm)                         0.000    4.400      530
+AR33_Pluviometria(mm)                         0.000    3.800      552
+AR34_Pluviometria(mm)                         0.000    4.000      563
+E_33_Pluviometria(mm)                         0.000    4.200      528
+MC05_Pluviometria(mm)                         0.000    4.000      542
+MC06_Pluviometria(mm)                         0.000    3.000      546
+P_45_Pluviometria(mm)                         0.000    5.000      552
+P_46_Pluviometria(mm)                         0.000    5.800      563
+P_47_Pluviometria(mm)                         0.000    5.400      561
+P_48_Pluviometria(mm)                         0.000    6.600      540
+Total precipitation_Media(mm)                 0.000    2.190      566
+Total precipitation_Maximo(mm)                0.000    4.138      566
+CotaEmbalse(msnm)                           216.590  221.640    1,665
+AR28_Temperatura_ambiente(degC)              -2.710   37.860    1,821
+E_33_Cota_Embalse(m)                        298.260  307.818    1,670
+E_33_Volumen_Embalse(Hm3)                     5.976   82.087    1,687
+MC05_Cota_Rio(m)                            245.688  249.574    1,694
+MC06_Cota_Rio(m)                             88.173   97.310    1,346
+MC06_Temperatura_ambiente(degC)              -1.539   38.499    7,484
+Surface pressure_Media(mbar)                924.528  956.477    1,697
+Surface pressure_Maximo(mbar)               957.075  989.459    1,697
+2 metre temperature_Media(C)                 -0.296   35.962    1,697
+2 metre temperature_Maximo(C)                 1.785   38.348    1,697
+Instantaneous 10 metre wind gust_Media(km/h)    7.999   58.829    1,697
+Instantaneous 10 metre wind gust_Maximo(km/h)   11.046   73.571    1,697
+----------------------------------------------------------------------
+Total valores clipped: 82,634
+======================================================================

@@ -1,0 +1,14 @@
+Rango temporal: 2012-01-01 00:00:00  ->  2024-11-24 23:00:00
+Registros antes de reindexar: 113,088
+
+=======================================================
+  AUDITORIA DEL INDICE TEMPORAL
+=======================================================
+  Timestamps esperados (grilla horaria) :    113,088
+  Timestamps con datos reales           :    113,088
+  Huecos temporales expuestos           :          0
+  Porcentaje de huecos                  :      0.00%
+=======================================================
+Sin duplicados en el indice temporal.
+Frecuencia inferida tras reindexar: h
+Dimensiones del DataFrame: (113088, 51)

@@ -1,0 +1,48 @@
+======================================================================
+  IMPUTACION DE BRECHAS LARGAS (> 6h)
+======================================================================
+
+--- Reconstruccion Fourier (temperatura) ---
+AR28_Temperatura_ambiente(degC): 118 imputados por Fourier (0 NaN restantes)
+MC06_Temperatura_ambiente(degC): 5,848 imputados por Fourier (0 NaN restantes)
+
+--- Precipitacion (sin interpolacion) ---
+AC16_Pluviometria(mm): sin NaN restantes
+AR28_Pluviometria(mm): sin NaN restantes
+AR30_Pluviometria(mm): sin NaN restantes
+AR31_Pluviometria_(mm): sin NaN restantes
+AR32_Pluviometria(mm): sin NaN restantes
+AR33_Pluviometria(mm): sin NaN restantes
+AR34_Pluviometria(mm): sin NaN restantes
+E_33_Pluviometria(mm): sin NaN restantes
+MC05_Pluviometria(mm): sin NaN restantes
+MC06_Pluviometria(mm): sin NaN restantes
+P_45_Pluviometria(mm): sin NaN restantes
+P_46_Pluviometria(mm): 13 NaN -> 0 (asuncion conservadora: sin lluvia)
+P_47_Pluviometria(mm): sin NaN restantes
+P_48_Pluviometria(mm): sin NaN restantes
+Total precipitation_Media(mm): sin NaN restantes
+Total precipitation_Maximo(mm): sin NaN restantes
+
+--- KNN Imputer (resto de variables - optimizado) ---
+CaudalPozoRey(m3s): 1,179 imputados por KNN (k=5)
+CaudalEntrante1H(m3s): 415 imputados por KNN (k=5)
+CaudalEntrante6H(m3s): 3,203 imputados por KNN (k=5)
+CaudalVertido(m3s): 363 imputados por KNN (k=5)
+AC16_Caudal_Canal(m3s): 199 imputados por KNN (k=5)
+AR28_Caudal_Rio(m3s): 1,528 imputados por KNN (k=5)
+AR30_Caudal_Rio(m3s): 689 imputados por KNN (k=5)
+AR31_Caudal_Rio(m3s): 641 imputados por KNN (k=5)
+AR32_Caudal_Rio(m3s): 721 imputados por KNN (k=5)
+AR33_Caudal_Rio(m3s): 868 imputados por KNN (k=5)
+AR34_Caudal_Rio(m3s): 1,147 imputados por KNN (k=5)
+E_33_Caudal_Salida(m3s): 796 imputados por KNN (k=5)
+E_33_Cota_Embalse(m): 8 imputados por KNN (k=5)
+
+======================================================================
+  RESUMEN POST-IMPUTACION
+======================================================================
+Todas las variables numericas tienen 0 NaN restantes.
+
+NaN totales en el DataFrame: 0
+======================================================================

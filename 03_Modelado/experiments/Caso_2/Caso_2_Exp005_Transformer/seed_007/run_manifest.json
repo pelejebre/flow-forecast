@@ -1,0 +1,31 @@
+{
+  "seed": 7,
+  "run_name": "Caso_2_Exp005_Transformer",
+  "checkpoint": "/home/pelejebre/laboratorio-ia/workspace/_PhD/04. Modelado/models/checkpoints/Caso_2_Exp005_Transformer_seed007.pt",
+  "best_epoch": 15,
+  "epochs_completed": 35,
+  "monitor": "global_physical_1_minus_KGE_validation_24h",
+  "train_loss": "MSE_scaled_all_train",
+  "test_used_for_selection": false,
+  "device": "cuda",
+  "parameters": 71192,
+  "data_export_run_id": "20260917T194345496053Z",
+  "source_manifest_sha256": "4056c99c192ddcd161c250936882e012bde007bd4c436722ba07ff8259879f45",
+  "training_authorization_sha256": "6dc98f6f2dc4c7bd603ea8b494fd68e6ed78c15544556ef4ac5d3df199d3f09f",
+  "training_scope": "retrospective_eda_export_not_operationally_causal",
+  "test_mask_sha256": "9cfdf6e308d3b344a9febe78a9ab6ea97cd263e05f4dc79c2843d55d16aac558",
+  "telemetry": {
+    "energy_wh": 3.9579372230640963,
+    "power_max_w": 185.39,
+    "vram_mean_pct": 6.675217391304351
+  },
+  "architecture": {
+    "class": "TemporalTransformerEncoder",
+    "d_model": 64,
+    "nhead": 4,
+    "num_layers": 2,
+    "dim_feedforward": 128,
+    "dropout": 0.2,
+    "readout": "last_token_direct_24"
+  }
+}

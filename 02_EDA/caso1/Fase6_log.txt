@@ -1,0 +1,112 @@
+======================================================================
+  FASE 6 — TRATAMIENTO ASIMETRIA Y ZERO-INFLATED (CASO 1)
+======================================================================
+
+Diagnóstico de asimetría inicial (skewness):
+  CaudalPozoRey(m3s)                         | skewness =   4.2705
+  AC16_Caudal_Canal(m3s)                     | skewness =   0.9585
+  AR28_Caudal_Rio(m3s)                       | skewness =   3.4147
+  AR30_Caudal_Rio(m3s)                       | skewness =   2.6401
+  AR31_Caudal_Rio(m3s)                       | skewness =   3.7416
+  AR34_Caudal_Rio(m3s)                       | skewness =   4.0456
+  E_33_Caudal_Salida(m3s)                    | skewness =   3.8400
+  AC16_Pluviometria(mm)                      | skewness =   7.0364
+  AR28_Pluviometria(mm)                      | skewness =   7.2208
+  AR30_Pluviometria(mm)                      | skewness =   6.6978
+  AR31_Pluviometria_(mm)                     | skewness =   6.7557
+  AR32_Pluviometria(mm)                      | skewness =   6.7999
+  AR34_Pluviometria(mm)                      | skewness =   7.1300
+  E_33_Pluviometria(mm)                      | skewness =   7.1041
+  P_45_Pluviometria(mm)                      | skewness =   6.5273
+  P_46_Pluviometria(mm)                      | skewness =   6.5168
+  P_47_Pluviometria(mm)                      | skewness =   6.3719
+  MC05_Pluviometria(mm)                      | skewness =   7.0176
+  Total precipitation_Media(mm)              | skewness =   5.1457
+  Total precipitation_Maximo(mm)             | skewness =   4.3764
+  AR28_Temperatura_ambiente(degC)            | skewness =   0.4166
+  2 metre temperature_Media(C)               | skewness =   0.3998
+  2 metre temperature_Maximo(C)              | skewness =   0.4186
+  Surface pressure_Media(mbar)               | skewness =  -0.1106
+  Surface pressure_Maximo(mbar)              | skewness =   0.1285
+  Instantaneous 10 metre wind gust_Media(km/h) | skewness =   1.1171
+  Instantaneous 10 metre wind gust_Maximo(km/h) | skewness =   1.0054
+  E_33_Cota_Embalse(m)                       | skewness =  -0.8247
+  E_33_Volumen_Embalse(Hm3)                  | skewness =  -0.3415
+  flag_isolation_forest                      | skewness =   9.8488
+  flag_lof                                   | skewness =   9.8488
+  is_outlier_iqr_any                         | skewness =   0.9022
+  is_spike                                   | skewness =   3.6045
+  is_anomaly_multivar                        | skewness =   7.0860
+Transformada raíz cúbica creada para: AC16_Pluviometria(mm)
+Transformada raíz cúbica creada para: AR28_Pluviometria(mm)
+Transformada raíz cúbica creada para: AR30_Pluviometria(mm)
+Transformada raíz cúbica creada para: AR31_Pluviometria_(mm)
+Transformada raíz cúbica creada para: AR32_Pluviometria(mm)
+Transformada raíz cúbica creada para: AR34_Pluviometria(mm)
+Transformada raíz cúbica creada para: E_33_Pluviometria(mm)
+Transformada raíz cúbica creada para: P_45_Pluviometria(mm)
+Transformada raíz cúbica creada para: P_46_Pluviometria(mm)
+Transformada raíz cúbica creada para: P_47_Pluviometria(mm)
+Transformada raíz cúbica creada para: MC05_Pluviometria(mm)
+Transformada raíz cúbica creada para: Total precipitation_Media(mm)
+Transformada raíz cúbica creada para: Total precipitation_Maximo(mm)
+Transformada raíz cúbica creada para: CaudalPozoRey(m3s)
+Transformada raíz cúbica creada para: AC16_Caudal_Canal(m3s)
+Transformada raíz cúbica creada para: AR28_Caudal_Rio(m3s)
+Transformada raíz cúbica creada para: AR30_Caudal_Rio(m3s)
+Transformada raíz cúbica creada para: AR31_Caudal_Rio(m3s)
+Transformada raíz cúbica creada para: AR34_Caudal_Rio(m3s)
+Transformada raíz cúbica creada para: E_33_Caudal_Salida(m3s)
+Flag rain creado para: AC16_Pluviometria(mm)
+Flag rain creado para: AR28_Pluviometria(mm)
+Flag rain creado para: AR30_Pluviometria(mm)
+Flag rain creado para: AR31_Pluviometria_(mm)
+Flag rain creado para: AR32_Pluviometria(mm)
+Flag rain creado para: AR34_Pluviometria(mm)
+Flag rain creado para: E_33_Pluviometria(mm)
+Flag rain creado para: P_45_Pluviometria(mm)
+Flag rain creado para: P_46_Pluviometria(mm)
+Flag rain creado para: P_47_Pluviometria(mm)
+Flag rain creado para: MC05_Pluviometria(mm)
+Flag rain creado para: Total precipitation_Media(mm)
+Flag rain creado para: Total precipitation_Maximo(mm)
+Rolling sum 6h creada para: AC16_Pluviometria(mm)
+Rolling sum 24h creada para: AC16_Pluviometria(mm)
+Rolling sum 72h creada para: AC16_Pluviometria(mm)
+Rolling sum 6h creada para: AR28_Pluviometria(mm)
+Rolling sum 24h creada para: AR28_Pluviometria(mm)
+Rolling sum 72h creada para: AR28_Pluviometria(mm)
+Rolling sum 6h creada para: AR30_Pluviometria(mm)
+Rolling sum 24h creada para: AR30_Pluviometria(mm)
+Rolling sum 72h creada para: AR30_Pluviometria(mm)
+Rolling sum 6h creada para: AR31_Pluviometria_(mm)
+Rolling sum 24h creada para: AR31_Pluviometria_(mm)
+Rolling sum 72h creada para: AR31_Pluviometria_(mm)
+Rolling sum 6h creada para: AR32_Pluviometria(mm)
+Rolling sum 24h creada para: AR32_Pluviometria(mm)
+Rolling sum 72h creada para: AR32_Pluviometria(mm)
+Rolling sum 6h creada para: AR34_Pluviometria(mm)
+Rolling sum 24h creada para: AR34_Pluviometria(mm)
+Rolling sum 72h creada para: AR34_Pluviometria(mm)
+Rolling sum 6h creada para: E_33_Pluviometria(mm)
+Rolling sum 24h creada para: E_33_Pluviometria(mm)
+Rolling sum 72h creada para: E_33_Pluviometria(mm)
+Rolling sum 6h creada para: P_45_Pluviometria(mm)
+Rolling sum 24h creada para: P_45_Pluviometria(mm)
+Rolling sum 72h creada para: P_45_Pluviometria(mm)
+Rolling sum 6h creada para: P_46_Pluviometria(mm)
+Rolling sum 24h creada para: P_46_Pluviometria(mm)
+Rolling sum 72h creada para: P_46_Pluviometria(mm)
+Rolling sum 6h creada para: P_47_Pluviometria(mm)
+Rolling sum 24h creada para: P_47_Pluviometria(mm)
+Rolling sum 72h creada para: P_47_Pluviometria(mm)
+Rolling sum 6h creada para: MC05_Pluviometria(mm)
+Rolling sum 24h creada para: MC05_Pluviometria(mm)
+Rolling sum 72h creada para: MC05_Pluviometria(mm)
+Rolling sum 6h creada para: Total precipitation_Media(mm)
+Rolling sum 24h creada para: Total precipitation_Media(mm)
+Rolling sum 72h creada para: Total precipitation_Media(mm)
+Rolling sum 6h creada para: Total precipitation_Maximo(mm)
+Rolling sum 24h creada para: Total precipitation_Maximo(mm)
+Rolling sum 72h creada para: Total precipitation_Maximo(mm)
+======================================================================

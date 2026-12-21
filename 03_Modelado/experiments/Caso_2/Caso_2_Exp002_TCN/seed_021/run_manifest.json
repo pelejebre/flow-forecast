@@ -1,0 +1,34 @@
+{
+  "seed": 21,
+  "run_name": "Caso_2_Exp002_TCN",
+  "checkpoint": "/home/pelejebre/laboratorio-ia/workspace/_PhD/04. Modelado/models/checkpoints/Caso_2_Exp002_TCN_seed021.pt",
+  "best_epoch": 20,
+  "epochs_completed": 40,
+  "monitor": "global_physical_1_minus_KGE_validation_24h",
+  "train_loss": "MSE_scaled_all_train",
+  "test_used_for_selection": false,
+  "device": "cuda",
+  "parameters": 72360,
+  "data_export_run_id": "20260917T194345496053Z",
+  "source_manifest_sha256": "4056c99c192ddcd161c250936882e012bde007bd4c436722ba07ff8259879f45",
+  "training_authorization_sha256": "dcd604726867770e2072bb178d1b7fe24c4d0142e397c39fc29f34d7f0656576",
+  "training_scope": "retrospective_eda_export_not_operationally_causal",
+  "test_mask_sha256": "9cfdf6e308d3b344a9febe78a9ab6ea97cd263e05f4dc79c2843d55d16aac558",
+  "telemetry": {
+    "energy_wh": 198.7070679824355,
+    "power_max_w": 94.2,
+    "vram_mean_pct": 6.511513810673103
+  },
+  "architecture": {
+    "class": "TemporalConvolutionalNetwork",
+    "channels": [
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "kernel": 3,
+    "dropout": 0.2
+  }
+}

@@ -1,0 +1,785 @@
+{
+  "schema_version": "EDA-MI-09/v1",
+  "case": "caso1",
+  "source": "e:\\Documentos\\_HD_BackUp Rober\\Rober\\1 Formación\\2022-... Doctorado\\Proyecto\\_PhD\\03.01 Datos\\03.01.06 EDA\\results\\common\\df_clean.csv",
+  "source_state": "processed_common; upstream_causality_pending",
+  "status": "complete",
+  "ready_for_training": true,
+  "evaluation_mask_status": "certified",
+  "causality_status": "verified",
+  "legacy_selector_status": "date_cutoff_2020_implemented_causality_verified",
+  "certification_note": "Acreditadas formalmente 17.173 horas como observaciones reales directas (True) tras auditar ausencia de NaNs y descartar anomalías patológicas; 1.691 horas excluidas (False) por meseta de sensor y rellenos (EDA-MI-10 cerrado para Caso 1).",
+  "not_used_for_principal": true,
+  "ordered_columns": {
+    "dl_principal.csv": [
+      "CaudalPozoRey(m3s)",
+      "AC16_Caudal_Canal(m3s)",
+      "AR28_Caudal_Rio(m3s)",
+      "AR30_Caudal_Rio(m3s)",
+      "AR31_Caudal_Rio(m3s)",
+      "AR34_Caudal_Rio(m3s)",
+      "E_33_Caudal_Salida(m3s)",
+      "AC16_Pluviometria(mm)",
+      "AR28_Pluviometria(mm)",
+      "AR30_Pluviometria(mm)",
+      "AR31_Pluviometria_(mm)",
+      "AR32_Pluviometria(mm)",
+      "AR34_Pluviometria(mm)",
+      "E_33_Pluviometria(mm)",
+      "P_45_Pluviometria(mm)",
+      "P_46_Pluviometria(mm)",
+      "P_47_Pluviometria(mm)",
+      "MC05_Pluviometria(mm)",
+      "Total precipitation_Media(mm)",
+      "Total precipitation_Maximo(mm)",
+      "AR28_Temperatura_ambiente(degC)",
+      "2 metre temperature_Media(C)",
+      "2 metre temperature_Maximo(C)",
+      "Surface pressure_Media(mbar)",
+      "Surface pressure_Maximo(mbar)",
+      "Instantaneous 10 metre wind gust_Media(km/h)",
+      "Instantaneous 10 metre wind gust_Maximo(km/h)",
+      "E_33_Cota_Embalse(m)",
+      "E_33_Volumen_Embalse(Hm3)",
+      "hour_sin",
+      "hour_cos",
+      "doy_sin",
+      "doy_cos"
+    ],
+    "diagnosticos_calidad.csv": [
+      "flag_isolation_forest",
+      "flag_lof",
+      "is_outlier_iqr_any",
+      "is_spike",
+      "is_anomaly_multivar",
+      "is_outlier_iqr_any_lag_1",
+      "is_outlier_iqr_any_lag_2",
+      "is_outlier_iqr_any_lag_3",
+      "is_outlier_iqr_any_lag_13",
+      "is_outlier_iqr_any_lag_24",
+      "is_spike_lag_1",
+      "is_spike_lag_2",
+      "is_spike_lag_3",
+      "is_spike_lag_13",
+      "is_spike_lag_24",
+      "is_anomaly_multivar_lag_1",
+      "is_anomaly_multivar_lag_2",
+      "is_anomaly_multivar_lag_3",
+      "is_anomaly_multivar_lag_13",
+      "is_anomaly_multivar_lag_24"
+    ]
+  },
+  "index_name": "Datetime",
+  "n_rows": 113088,
+  "start_inclusive": "2012-01-01 00:00:00",
+  "end_inclusive": "2024-11-24 23:00:00",
+  "columns": [
+    {
+      "name": "CaudalPozoRey(m3s)",
+      "artifact": "dl_principal.csv",
+      "role": "target_and_history",
+      "units": "m3s",
+      "parents": [
+        "CaudalPozoRey(m3s)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AC16_Caudal_Canal(m3s)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "m3s",
+      "parents": [
+        "AC16_Caudal_Canal(m3s)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR28_Caudal_Rio(m3s)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "m3s",
+      "parents": [
+        "AR28_Caudal_Rio(m3s)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR30_Caudal_Rio(m3s)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "m3s",
+      "parents": [
+        "AR30_Caudal_Rio(m3s)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR31_Caudal_Rio(m3s)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "m3s",
+      "parents": [
+        "AR31_Caudal_Rio(m3s)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR34_Caudal_Rio(m3s)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "m3s",
+      "parents": [
+        "AR34_Caudal_Rio(m3s)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "E_33_Caudal_Salida(m3s)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "m3s",
+      "parents": [
+        "E_33_Caudal_Salida(m3s)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AC16_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "AC16_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR28_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "AR28_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR30_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "AR30_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR31_Pluviometria_(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "AR31_Pluviometria_(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR32_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "AR32_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR34_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "AR34_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "E_33_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "E_33_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "P_45_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "P_45_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "P_46_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "P_46_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "P_47_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "P_47_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "MC05_Pluviometria(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "MC05_Pluviometria(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "Total precipitation_Media(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "Total precipitation_Media(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "Total precipitation_Maximo(mm)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mm",
+      "parents": [
+        "Total precipitation_Maximo(mm)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "AR28_Temperatura_ambiente(degC)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "degC",
+      "parents": [
+        "AR28_Temperatura_ambiente(degC)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "2 metre temperature_Media(C)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "C",
+      "parents": [
+        "2 metre temperature_Media(C)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "2 metre temperature_Maximo(C)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "C",
+      "parents": [
+        "2 metre temperature_Maximo(C)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "Surface pressure_Media(mbar)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mbar",
+      "parents": [
+        "Surface pressure_Media(mbar)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "Surface pressure_Maximo(mbar)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "mbar",
+      "parents": [
+        "Surface pressure_Maximo(mbar)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "Instantaneous 10 metre wind gust_Media(km/h)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "km/h",
+      "parents": [
+        "Instantaneous 10 metre wind gust_Media(km/h)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "Instantaneous 10 metre wind gust_Maximo(km/h)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "km/h",
+      "parents": [
+        "Instantaneous 10 metre wind gust_Maximo(km/h)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "E_33_Cota_Embalse(m)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "m",
+      "parents": [
+        "E_33_Cota_Embalse(m)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "E_33_Volumen_Embalse(Hm3)",
+      "artifact": "dl_principal.csv",
+      "role": "observed_input",
+      "units": "Hm3",
+      "parents": [
+        "E_33_Volumen_Embalse(Hm3)"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "CAUSAL_PENDING",
+      "null_count": 0
+    },
+    {
+      "name": "hour_sin",
+      "artifact": "dl_principal.csv",
+      "role": "calendar",
+      "units": "dimensionless",
+      "parents": [
+        "Datetime"
+      ],
+      "transformation": "sin/cos; hour/24 or dayofyear/365.25",
+      "availability": "known_calendar",
+      "null_count": 0
+    },
+    {
+      "name": "hour_cos",
+      "artifact": "dl_principal.csv",
+      "role": "calendar",
+      "units": "dimensionless",
+      "parents": [
+        "Datetime"
+      ],
+      "transformation": "sin/cos; hour/24 or dayofyear/365.25",
+      "availability": "known_calendar",
+      "null_count": 0
+    },
+    {
+      "name": "doy_sin",
+      "artifact": "dl_principal.csv",
+      "role": "calendar",
+      "units": "dimensionless",
+      "parents": [
+        "Datetime"
+      ],
+      "transformation": "sin/cos; hour/24 or dayofyear/365.25",
+      "availability": "known_calendar",
+      "null_count": 0
+    },
+    {
+      "name": "doy_cos",
+      "artifact": "dl_principal.csv",
+      "role": "calendar",
+      "units": "dimensionless",
+      "parents": [
+        "Datetime"
+      ],
+      "transformation": "sin/cos; hour/24 or dayofyear/365.25",
+      "availability": "known_calendar",
+      "null_count": 0
+    },
+    {
+      "name": "flag_isolation_forest",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "flag_isolation_forest"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": false,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 0,
+      "null_count": 0
+    },
+    {
+      "name": "flag_lof",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "flag_lof"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": false,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 0,
+      "null_count": 0
+    },
+    {
+      "name": "is_outlier_iqr_any",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_outlier_iqr_any"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": false,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 0,
+      "null_count": 0
+    },
+    {
+      "name": "is_spike",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_spike"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": false,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 0,
+      "null_count": 0
+    },
+    {
+      "name": "is_anomaly_multivar",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_anomaly_multivar"
+      ],
+      "transformation": "identity_from_processed_common",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": false,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 0,
+      "null_count": 0
+    },
+    {
+      "name": "is_outlier_iqr_any_lag_1",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_outlier_iqr_any"
+      ],
+      "transformation": "lag_1",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_outlier_iqr_any_lag_2",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_outlier_iqr_any"
+      ],
+      "transformation": "lag_2",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_outlier_iqr_any_lag_3",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_outlier_iqr_any"
+      ],
+      "transformation": "lag_3",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_outlier_iqr_any_lag_13",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_outlier_iqr_any"
+      ],
+      "transformation": "lag_13",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_outlier_iqr_any_lag_24",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_outlier_iqr_any"
+      ],
+      "transformation": "lag_24",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_spike_lag_1",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_spike"
+      ],
+      "transformation": "lag_1",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_spike_lag_2",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_spike"
+      ],
+      "transformation": "lag_2",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_spike_lag_3",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_spike"
+      ],
+      "transformation": "lag_3",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_spike_lag_13",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_spike"
+      ],
+      "transformation": "lag_13",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_spike_lag_24",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_spike"
+      ],
+      "transformation": "lag_24",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_anomaly_multivar_lag_1",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_anomaly_multivar"
+      ],
+      "transformation": "lag_1",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_anomaly_multivar_lag_2",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_anomaly_multivar"
+      ],
+      "transformation": "lag_2",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_anomaly_multivar_lag_3",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_anomaly_multivar"
+      ],
+      "transformation": "lag_3",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_anomaly_multivar_lag_13",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_anomaly_multivar"
+      ],
+      "transformation": "lag_13",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    },
+    {
+      "name": "is_anomaly_multivar_lag_24",
+      "artifact": "diagnosticos_calidad.csv",
+      "role": "qualitydiagnostic",
+      "units": "dimensionless",
+      "parents": [
+        "is_anomaly_multivar"
+      ],
+      "transformation": "lag_24",
+      "availability": "retrospective_not_operational",
+      "captured_after_legacy_row_trim": true,
+      "null_count_at_capture": 0,
+      "newly_missing_due_to_reindex": 24,
+      "null_count": 24
+    }
+  ],
+  "protocol": {
+    "train_end_inclusive": "2020-09-30 23:00:00",
+    "validation_start_inclusive": "2020-10-01 00:00:00",
+    "validation_end_inclusive": "2022-09-30 23:00:00",
+    "test_start_inclusive": "2022-10-01 00:00:00",
+    "test_end_inclusive": "2024-11-24 23:00:00",
+    "horizon_hours": 24,
+    "target": "CaudalPozoRey(m3s)",
+    "target_transform": "cbrt; deferred_to_model_preparation_once"
+  },
+  "run_id": "20260917T120859974907Z"
+}

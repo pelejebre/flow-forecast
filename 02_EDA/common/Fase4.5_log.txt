@@ -1,0 +1,35 @@
+=================================================================
+  DISCRIMINACION — sensor error vs anomalia real
+=================================================================
+CaudalPozoRey(m3s):
+   Flagged total: 3,074  |  Anomalía real: 1,037  |  Sensor→NaN: 2,037
+CaudalEntrante1H(m3s):
+   Flagged total: 5,392  |  Anomalía real: 485  |  Sensor→NaN: 4,907
+CaudalEntrante6H(m3s):
+   Flagged total: 4,647  |  Anomalía real: 705  |  Sensor→NaN: 3,942
+CaudalVertido(m3s):
+   Flagged total: 1,654  |  Anomalía real: 374  |  Sensor→NaN: 1,280
+AC16_Caudal_Canal(m3s):
+   Flagged total: 1,421  |  Anomalía real: 123  |  Sensor→NaN: 1,298
+AR28_Caudal_Rio(m3s):
+   Flagged total: 3,816  |  Anomalía real: 1,169  |  Sensor→NaN: 2,647
+AR30_Caudal_Rio(m3s):
+   Flagged total: 2,614  |  Anomalía real: 1,481  |  Sensor→NaN: 1,133
+AR31_Caudal_Rio(m3s):
+   Flagged total: 2,930  |  Anomalía real: 1,599  |  Sensor→NaN: 1,331
+AR32_Caudal_Rio(m3s):
+   Flagged total: 3,055  |  Anomalía real: 1,628  |  Sensor→NaN: 1,427
+AR33_Caudal_Rio(m3s):
+   Flagged total: 2,942  |  Anomalía real: 1,452  |  Sensor→NaN: 1,490
+AR34_Caudal_Rio(m3s):
+   Flagged total: 3,852  |  Anomalía real: 1,662  |  Sensor→NaN: 2,190
+E_33_Caudal_Salida(m3s):
+   Flagged total: 2,032  |  Anomalía real: 448  |  Sensor→NaN: 1,584
+
+-----------------------------------------------------------------
+Total valores convertidos a NaN (sensor error): 25,266
+Total anomalías reales conservadas:             12,163
+Filas con flag is_outlier_iqr_any:              33,294
+Filas con flag is_spike:                        7,101
+Filas con flag is_anomaly_multivar:             2,126
+=================================================================

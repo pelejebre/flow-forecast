@@ -1,0 +1,176 @@
+Variable,type,status,n_unique,min_class_count,MI_nats,rank,n_sample,cutoff_exclusive,seed,n_neighbors
+CaudalPozoRey(m3s),continuous,estimated,1782,,1.095421967175156,1.0,10000,2020-10-01 00:00:00,42,3
+CaudalPozoRey(m3s)_cbrt,continuous,estimated,1782,,1.0886680958198305,2.0,10000,2020-10-01 00:00:00,42,3
+MC05_Cota_Rio(m),continuous,estimated,1884,,1.0151606893969314,3.0,10000,2020-10-01 00:00:00,42,3
+MC06_Cota_Rio(m),continuous,estimated,2512,,1.015048301539264,4.0,10000,2020-10-01 00:00:00,42,3
+AR31_Caudal_Rio(m3s),continuous,estimated,1043,,0.7919737579976474,5.0,10000,2020-10-01 00:00:00,42,3
+AR31_Caudal_Rio(m3s)_cbrt,continuous,estimated,1043,,0.7853722449756022,6.0,10000,2020-10-01 00:00:00,42,3
+AR33_Caudal_Rio(m3s),continuous,estimated,1480,,0.7491769040256875,7.0,10000,2020-10-01 00:00:00,42,3
+AR28_Caudal_Rio(m3s),continuous,estimated,2267,,0.7443262006270333,8.0,10000,2020-10-01 00:00:00,42,3
+AR32_Caudal_Rio(m3s)_cbrt,continuous,estimated,1129,,0.7426213075561359,9.0,10000,2020-10-01 00:00:00,42,3
+AR32_Caudal_Rio(m3s),continuous,estimated,1129,,0.7361880290331317,10.0,10000,2020-10-01 00:00:00,42,3
+AR33_Caudal_Rio(m3s)_cbrt,continuous,estimated,1480,,0.7329305278206073,11.0,10000,2020-10-01 00:00:00,42,3
+AR28_Caudal_Rio(m3s)_cbrt,continuous,estimated,2267,,0.7255070629895242,12.0,10000,2020-10-01 00:00:00,42,3
+AR30_Caudal_Rio(m3s),continuous,estimated,3418,,0.623592082754648,13.0,10000,2020-10-01 00:00:00,42,3
+AR34_Caudal_Rio(m3s),continuous,estimated,1990,,0.613993071789376,14.0,10000,2020-10-01 00:00:00,42,3
+AR34_Caudal_Rio(m3s)_cbrt,continuous,estimated,1989,,0.6125506294923406,15.0,10000,2020-10-01 00:00:00,42,3
+AR30_Caudal_Rio(m3s)_cbrt,continuous,estimated,3418,,0.6071756604242262,16.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Media(mm)_roll_sum_72h_cbrt,continuous,estimated,6849,,0.427137898157941,17.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Maximo(mm)_roll_sum_72h_cbrt,continuous,estimated,6573,,0.39915319678275996,18.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Media(mm)_roll_sum_72h,continuous,estimated,6860,,0.3940865903102937,19.0,10000,2020-10-01 00:00:00,42,3
+AC16_Caudal_Canal(m3s)_cbrt,continuous,estimated,2077,,0.3867643378108516,20.0,10000,2020-10-01 00:00:00,42,3
+AC16_Caudal_Canal(m3s),continuous,estimated,2078,,0.38307420508457923,21.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Maximo(mm)_roll_sum_72h,continuous,estimated,6674,,0.36521281439813524,22.0,10000,2020-10-01 00:00:00,42,3
+P_46_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,1193,,0.3428383047988981,23.0,10000,2020-10-01 00:00:00,42,3
+P_48_Pluviometria(mm)_roll_sum_72h,continuous,estimated,1636,,0.3354880459341909,24.0,10000,2020-10-01 00:00:00,42,3
+P_47_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,998,,0.3336679543538792,25.0,10000,2020-10-01 00:00:00,42,3
+P_48_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,1204,,0.33147217229611403,26.0,10000,2020-10-01 00:00:00,42,3
+AC16_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,689,,0.3256032493684953,27.0,10000,2020-10-01 00:00:00,42,3
+P_46_Pluviometria(mm)_roll_sum_72h,continuous,estimated,1470,,0.32447104159987283,28.0,10000,2020-10-01 00:00:00,42,3
+AC16_Pluviometria(mm)_roll_sum_72h,continuous,estimated,967,,0.32380981349760285,29.0,10000,2020-10-01 00:00:00,42,3
+MC05_Pluviometria(mm)_roll_sum_72h,continuous,estimated,1175,,0.32368427082496654,30.0,10000,2020-10-01 00:00:00,42,3
+P_47_Pluviometria(mm)_roll_sum_72h,continuous,estimated,1309,,0.32176423605821647,31.0,10000,2020-10-01 00:00:00,42,3
+MC05_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,809,,0.3137923720865179,32.0,10000,2020-10-01 00:00:00,42,3
+AR32_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,752,,0.308562369999827,33.0,10000,2020-10-01 00:00:00,42,3
+AR30_Pluviometria(mm)_roll_sum_72h,continuous,estimated,978,,0.306716137971212,34.0,10000,2020-10-01 00:00:00,42,3
+AR33_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,629,,0.30656537498264225,35.0,10000,2020-10-01 00:00:00,42,3
+P_45_Pluviometria(mm)_roll_sum_72h,continuous,estimated,1278,,0.3046629716782916,36.0,10000,2020-10-01 00:00:00,42,3
+AR30_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,794,,0.3045001197807724,37.0,10000,2020-10-01 00:00:00,42,3
+AR34_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,800,,0.30440725712456507,38.0,10000,2020-10-01 00:00:00,42,3
+AR34_Pluviometria(mm)_roll_sum_72h,continuous,estimated,1100,,0.3030458886016305,39.0,10000,2020-10-01 00:00:00,42,3
+AR33_Pluviometria(mm)_roll_sum_72h,continuous,estimated,923,,0.3014648801440738,40.0,10000,2020-10-01 00:00:00,42,3
+AR31_Pluviometria_(mm)_roll_sum_72h_cbrt,continuous,estimated,772,,0.2970218245800025,41.0,10000,2020-10-01 00:00:00,42,3
+AR31_Pluviometria_(mm)_roll_sum_72h,continuous,estimated,1028,,0.29629162982060153,42.0,10000,2020-10-01 00:00:00,42,3
+E_33_Pluviometria(mm)_roll_sum_72h,continuous,estimated,988,,0.2948078001120771,43.0,10000,2020-10-01 00:00:00,42,3
+E_33_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,701,,0.29448750979728633,44.0,10000,2020-10-01 00:00:00,42,3
+P_45_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,946,,0.2943868708458286,45.0,10000,2020-10-01 00:00:00,42,3
+MC06_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,503,,0.2940137366599429,46.0,10000,2020-10-01 00:00:00,42,3
+AR28_Pluviometria(mm)_roll_sum_72h_cbrt,continuous,estimated,532,,0.292050803193709,47.0,10000,2020-10-01 00:00:00,42,3
+AR28_Pluviometria(mm)_roll_sum_72h,continuous,estimated,734,,0.29068553931877084,48.0,10000,2020-10-01 00:00:00,42,3
+MC06_Pluviometria(mm)_roll_sum_72h,continuous,estimated,751,,0.2896764518844268,49.0,10000,2020-10-01 00:00:00,42,3
+AR32_Pluviometria(mm)_roll_sum_72h,continuous,estimated,1054,,0.28935745204728436,50.0,10000,2020-10-01 00:00:00,42,3
+2 metre temperature_Maximo(C),continuous,estimated,9672,,0.230765718452294,51.0,10000,2020-10-01 00:00:00,42,3
+2 metre temperature_Media(C),continuous,estimated,9795,,0.22650347669720805,52.0,10000,2020-10-01 00:00:00,42,3
+MC06_Temperatura_ambiente(degC),continuous,estimated,3938,,0.20982630736779306,53.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Media(mm)_roll_sum_24h_cbrt,continuous,estimated,5967,,0.19741342422403285,54.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Media(mm)_roll_sum_24h,continuous,estimated,5978,,0.1860712481846578,55.0,10000,2020-10-01 00:00:00,42,3
+AR28_Temperatura_ambiente(degC),continuous,estimated,3276,,0.18472519740158155,56.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Maximo(mm)_roll_sum_24h_cbrt,continuous,estimated,5629,,0.17842802073540387,57.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Maximo(mm)_roll_sum_24h,continuous,estimated,5740,,0.16638697677376868,58.0,10000,2020-10-01 00:00:00,42,3
+AC16_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,472,,0.1540776743606309,59.0,10000,2020-10-01 00:00:00,42,3
+AC16_Pluviometria(mm)_roll_sum_24h,continuous,estimated,719,,0.14401128532625673,60.0,10000,2020-10-01 00:00:00,42,3
+P_48_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,718,,0.13115895458169113,61.0,10000,2020-10-01 00:00:00,42,3
+P_46_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,1050,,0.13034537804955493,62.0,10000,2020-10-01 00:00:00,42,3
+AR30_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,617,,0.12880653107089257,63.0,10000,2020-10-01 00:00:00,42,3
+P_45_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,686,,0.12830400763015515,64.0,10000,2020-10-01 00:00:00,42,3
+AR31_Pluviometria_(mm)_roll_sum_24h_cbrt,continuous,estimated,588,,0.12576118037722983,65.0,10000,2020-10-01 00:00:00,42,3
+MC05_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,515,,0.12397289987294347,66.0,10000,2020-10-01 00:00:00,42,3
+AR33_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,490,,0.12311874702846959,67.0,10000,2020-10-01 00:00:00,42,3
+P_46_Pluviometria(mm)_roll_sum_24h,continuous,estimated,1354,,0.12239468461633374,68.0,10000,2020-10-01 00:00:00,42,3
+P_47_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,822,,0.12218367681894993,69.0,10000,2020-10-01 00:00:00,42,3
+P_45_Pluviometria(mm)_roll_sum_24h,continuous,estimated,1013,,0.12198297912914846,70.0,10000,2020-10-01 00:00:00,42,3
+E_33_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,447,,0.12115434478854548,71.0,10000,2020-10-01 00:00:00,42,3
+AR28_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,454,,0.1207499865607593,72.0,10000,2020-10-01 00:00:00,42,3
+AR31_Pluviometria_(mm)_roll_sum_24h,continuous,estimated,870,,0.1207412531270382,73.0,10000,2020-10-01 00:00:00,42,3
+AR34_Pluviometria(mm)_roll_sum_24h,continuous,estimated,935,,0.12042521084936197,74.0,10000,2020-10-01 00:00:00,42,3
+AR34_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,631,,0.1191226335691975,75.0,10000,2020-10-01 00:00:00,42,3
+AR30_Pluviometria(mm)_roll_sum_24h,continuous,estimated,862,,0.11804326786013863,76.0,10000,2020-10-01 00:00:00,42,3
+P_48_Pluviometria(mm)_roll_sum_24h,continuous,estimated,1000,,0.117978377456057,77.0,10000,2020-10-01 00:00:00,42,3
+AR28_Pluviometria(mm)_roll_sum_24h,continuous,estimated,708,,0.11729159800441513,78.0,10000,2020-10-01 00:00:00,42,3
+AR32_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,566,,0.115739739712438,79.0,10000,2020-10-01 00:00:00,42,3
+E_33_Pluviometria(mm)_roll_sum_24h,continuous,estimated,653,,0.11204827887529545,80.0,10000,2020-10-01 00:00:00,42,3
+MC06_Pluviometria(mm)_roll_sum_24h_cbrt,continuous,estimated,450,,0.11132912018546115,81.0,10000,2020-10-01 00:00:00,42,3
+AR32_Pluviometria(mm)_roll_sum_24h,continuous,estimated,879,,0.10997693971548594,82.0,10000,2020-10-01 00:00:00,42,3
+MC05_Pluviometria(mm)_roll_sum_24h,continuous,estimated,780,,0.10969707928838002,83.0,10000,2020-10-01 00:00:00,42,3
+P_47_Pluviometria(mm)_roll_sum_24h,continuous,estimated,1181,,0.10646842782472898,84.0,10000,2020-10-01 00:00:00,42,3
+MC06_Pluviometria(mm)_roll_sum_24h,continuous,estimated,736,,0.1044517276968544,85.0,10000,2020-10-01 00:00:00,42,3
+Surface pressure_Maximo(mbar),continuous,estimated,8430,,0.10315309101374037,86.0,10000,2020-10-01 00:00:00,42,3
+AR33_Pluviometria(mm)_roll_sum_24h,continuous,estimated,751,,0.10284286499048845,87.0,10000,2020-10-01 00:00:00,42,3
+Surface pressure_Media(mbar),continuous,estimated,9331,,0.09534233365572309,88.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Media(mm)_roll_sum_6h_cbrt,continuous,estimated,4927,,0.07384441648390538,89.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Maximo(mm)_cbrt,continuous,estimated,1643,,0.0732954931980192,90.0,10000,2020-10-01 00:00:00,42,3
+P_48_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,507,,0.06546048169082841,91.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Maximo(mm)_roll_sum_6h_cbrt,continuous,estimated,4510,,0.06337046476535768,92.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Media(mm)_cbrt,continuous,estimated,2437,,0.06292374725366656,93.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Maximo(mm),continuous,estimated,1643,,0.0628424842238573,94.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Media(mm)_roll_sum_6h,continuous,estimated,4937,,0.06087740295204558,95.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Maximo(mm)_roll_sum_6h,continuous,estimated,4612,,0.0607107569246228,96.0,10000,2020-10-01 00:00:00,42,3
+P_47_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,537,,0.057782543069298864,97.0,10000,2020-10-01 00:00:00,42,3
+AR31_Pluviometria_(mm)_roll_sum_6h_cbrt,continuous,estimated,343,,0.05603365726594722,98.0,10000,2020-10-01 00:00:00,42,3
+P_47_Pluviometria(mm)_roll_sum_6h,continuous,estimated,784,,0.055653609746453725,99.0,10000,2020-10-01 00:00:00,42,3
+AR34_Pluviometria(mm)_roll_sum_6h,continuous,estimated,487,,0.05484729519626752,100.0,10000,2020-10-01 00:00:00,42,3
+AR32_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,326,,0.054516785466265816,101.0,10000,2020-10-01 00:00:00,42,3
+P_46_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,634,,0.05316143551818708,102.0,10000,2020-10-01 00:00:00,42,3
+Total precipitation_Media(mm),continuous,estimated,2439,,0.0519023852442162,103.0,10000,2020-10-01 00:00:00,42,3
+AC16_Pluviometria(mm)_roll_sum_6h,continuous,estimated,580,,0.05148956160345852,104.0,10000,2020-10-01 00:00:00,42,3
+AR32_Pluviometria(mm)_roll_sum_6h,continuous,estimated,505,,0.050848218991286664,105.0,10000,2020-10-01 00:00:00,42,3
+P_45_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,470,,0.04998761136502594,106.0,10000,2020-10-01 00:00:00,42,3
+AR28_Pluviometria(mm)_roll_sum_6h,continuous,estimated,397,,0.0497887880175818,107.0,10000,2020-10-01 00:00:00,42,3
+AR30_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,446,,0.049343515887758205,108.0,10000,2020-10-01 00:00:00,42,3
+AR31_Pluviometria_(mm)_roll_sum_6h,continuous,estimated,520,,0.048915254445486944,109.0,10000,2020-10-01 00:00:00,42,3
+P_48_Pluviometria(mm)_roll_sum_6h,continuous,estimated,799,,0.048513220905531895,110.0,10000,2020-10-01 00:00:00,42,3
+AR30_Pluviometria(mm)_roll_sum_6h,continuous,estimated,653,,0.047704513667854886,111.0,10000,2020-10-01 00:00:00,42,3
+AR33_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,301,,0.04599371403825403,112.0,10000,2020-10-01 00:00:00,42,3
+AR28_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,244,,0.0458798014853361,113.0,10000,2020-10-01 00:00:00,42,3
+AR34_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,331,,0.045619734119237254,114.0,10000,2020-10-01 00:00:00,42,3
+MC06_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,267,,0.045068720135633455,115.0,10000,2020-10-01 00:00:00,42,3
+P_46_Pluviometria(mm)_roll_sum_6h,continuous,estimated,837,,0.04440283584347515,116.0,10000,2020-10-01 00:00:00,42,3
+AC16_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,368,,0.044231251898143586,117.0,10000,2020-10-01 00:00:00,42,3
+MC05_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,468,,0.043697239747618966,118.0,10000,2020-10-01 00:00:00,42,3
+E_33_Pluviometria(mm)_roll_sum_6h,continuous,estimated,549,,0.04139481986894378,119.0,10000,2020-10-01 00:00:00,42,3
+E_33_Pluviometria(mm)_roll_sum_6h_cbrt,continuous,estimated,370,,0.041294793958064346,120.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_Total precipitation_Maximo(mm),discrete,estimated,2,2559.0,0.04103747281734349,121.0,10000,2020-10-01 00:00:00,42,3
+P_45_Pluviometria(mm)_roll_sum_6h,continuous,estimated,705,,0.03945194644727046,122.0,10000,2020-10-01 00:00:00,42,3
+P_48_Pluviometria(mm)_cbrt,continuous,estimated,63,,0.03919444558007168,123.0,10000,2020-10-01 00:00:00,42,3
+AR33_Pluviometria(mm)_roll_sum_6h,continuous,estimated,478,,0.037220818819889256,124.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_Total precipitation_Media(mm),discrete,estimated,2,1756.0,0.035808984637337504,125.0,10000,2020-10-01 00:00:00,42,3
+MC05_Pluviometria(mm)_roll_sum_6h,continuous,estimated,662,,0.03478323004602979,126.0,10000,2020-10-01 00:00:00,42,3
+MC06_Pluviometria(mm)_roll_sum_6h,continuous,estimated,438,,0.03451510253425383,127.0,10000,2020-10-01 00:00:00,42,3
+AR31_Pluviometria_(mm)_cbrt,continuous,estimated,46,,0.03390036931896212,128.0,10000,2020-10-01 00:00:00,42,3
+P_47_Pluviometria(mm)_cbrt,continuous,estimated,74,,0.03307870047067718,129.0,10000,2020-10-01 00:00:00,42,3
+P_48_Pluviometria(mm),continuous,estimated,63,,0.03234900960168119,130.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_P_48_Pluviometria(mm),discrete,estimated,2,1037.0,0.031699410050235466,131.0,10000,2020-10-01 00:00:00,42,3
+P_45_Pluviometria(mm)_cbrt,continuous,estimated,67,,0.03163362967990935,132.0,10000,2020-10-01 00:00:00,42,3
+AR28_Pluviometria(mm)_cbrt,continuous,estimated,31,,0.02793416484665112,133.0,10000,2020-10-01 00:00:00,42,3
+AR32_Pluviometria(mm)_cbrt,continuous,estimated,41,,0.027583076731723555,134.0,10000,2020-10-01 00:00:00,42,3
+MC05_Pluviometria(mm),continuous,estimated,54,,0.026893158588155774,135.0,10000,2020-10-01 00:00:00,42,3
+AR28_Pluviometria(mm),continuous,estimated,31,,0.023758575160699902,136.0,10000,2020-10-01 00:00:00,42,3
+Instantaneous 10 metre wind gust_Maximo(km/h),continuous,estimated,9848,,0.0236051953439107,137.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_P_45_Pluviometria(mm),discrete,estimated,2,804.0,0.023550249339762797,138.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_P_46_Pluviometria(mm),discrete,estimated,2,857.0,0.023145801922515474,139.0,10000,2020-10-01 00:00:00,42,3
+AR32_Pluviometria(mm),continuous,estimated,41,,0.023113382230543156,140.0,10000,2020-10-01 00:00:00,42,3
+AC16_Pluviometria(mm)_cbrt,continuous,estimated,43,,0.022982949149469967,141.0,10000,2020-10-01 00:00:00,42,3
+AR30_Pluviometria(mm)_cbrt,continuous,estimated,71,,0.02293386220781901,142.0,10000,2020-10-01 00:00:00,42,3
+AC16_Pluviometria(mm),continuous,estimated,43,,0.02284768556178296,143.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_P_47_Pluviometria(mm),discrete,estimated,2,859.0,0.022592193832089214,144.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_AR28_Pluviometria(mm),discrete,estimated,2,646.0,0.022277134633071904,145.0,10000,2020-10-01 00:00:00,42,3
+AR33_Pluviometria(mm),continuous,estimated,33,,0.02222403499149861,146.0,10000,2020-10-01 00:00:00,42,3
+MC05_Pluviometria(mm)_cbrt,continuous,estimated,54,,0.02220664191419397,147.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_E_33_Pluviometria(mm),discrete,estimated,2,682.0,0.021875132731618452,148.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_AR33_Pluviometria(mm),discrete,estimated,2,674.0,0.0215866521511765,149.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_AR30_Pluviometria(mm),discrete,estimated,2,759.0,0.021555330856859234,150.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_AC16_Pluviometria(mm),discrete,estimated,2,714.0,0.02144951696203279,151.0,10000,2020-10-01 00:00:00,42,3
+AR30_Pluviometria(mm),continuous,estimated,71,,0.021267461573542423,152.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_AR31_Pluviometria_(mm),discrete,estimated,2,785.0,0.021133006890255546,153.0,10000,2020-10-01 00:00:00,42,3
+P_46_Pluviometria(mm)_cbrt,continuous,estimated,141,,0.02100800026447258,154.0,10000,2020-10-01 00:00:00,42,3
+E_33_Pluviometria(mm)_cbrt,continuous,estimated,44,,0.02087561061964971,155.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_AR34_Pluviometria(mm),discrete,estimated,2,674.0,0.020777766575640566,156.0,10000,2020-10-01 00:00:00,42,3
+E_33_Pluviometria(mm),continuous,estimated,44,,0.020379681220063173,157.0,10000,2020-10-01 00:00:00,42,3
+P_47_Pluviometria(mm),continuous,estimated,74,,0.020091108780719846,158.0,10000,2020-10-01 00:00:00,42,3
+Instantaneous 10 metre wind gust_Media(km/h),continuous,estimated,9868,,0.019920077468356112,159.0,10000,2020-10-01 00:00:00,42,3
+P_45_Pluviometria(mm),continuous,estimated,67,,0.019613859569213243,160.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_MC05_Pluviometria(mm),discrete,estimated,2,663.0,0.018412469224153627,161.0,10000,2020-10-01 00:00:00,42,3
+AR34_Pluviometria(mm)_cbrt,continuous,estimated,80,,0.01756336864403263,162.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_AR32_Pluviometria(mm),discrete,estimated,2,753.0,0.01730809559228863,163.0,10000,2020-10-01 00:00:00,42,3
+MC06_Pluviometria(mm)_cbrt,continuous,estimated,30,,0.017179465768042412,164.0,10000,2020-10-01 00:00:00,42,3
+P_46_Pluviometria(mm),continuous,estimated,141,,0.01659445699938189,165.0,10000,2020-10-01 00:00:00,42,3
+AR31_Pluviometria_(mm),continuous,estimated,46,,0.014698846350513772,166.0,10000,2020-10-01 00:00:00,42,3
+AR34_Pluviometria(mm),continuous,estimated,80,,0.014617977003095195,167.0,10000,2020-10-01 00:00:00,42,3
+flag_rain_MC06_Pluviometria(mm),discrete,estimated,2,570.0,0.01448625414438065,168.0,10000,2020-10-01 00:00:00,42,3
+AR33_Pluviometria(mm)_cbrt,continuous,estimated,33,,0.01438989239169608,169.0,10000,2020-10-01 00:00:00,42,3
+MC06_Pluviometria(mm),continuous,estimated,30,,0.012617898059764876,170.0,10000,2020-10-01 00:00:00,42,3
+flag_isolation_forest,discrete,excluded_quality_diagnostic,2,,,,10000,2020-10-01 00:00:00,42,3
+flag_lof,discrete,excluded_quality_diagnostic,2,,,,10000,2020-10-01 00:00:00,42,3
+is_outlier_iqr_any,discrete,excluded_quality_diagnostic,2,,,,10000,2020-10-01 00:00:00,42,3
+is_spike,discrete,excluded_quality_diagnostic,2,,,,10000,2020-10-01 00:00:00,42,3
+is_anomaly_multivar,discrete,excluded_quality_diagnostic,2,,,,10000,2020-10-01 00:00:00,42,3
